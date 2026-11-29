@@ -1,35 +1,110 @@
 # FoodWise
 
-FoodWise is an AI-assisted food surplus and redistribution system for food businesses and NGOs. It now includes the working MVP described in the project deck: a FastAPI REST API, SQLAlchemy persistence, a responsive dashboard, analytics, donation workflow primitives, and a rolling-average waste forecast that can later be replaced with a trained scikit-learn model.
+### Make good food go further.
+
+FoodWise is a food-waste tracking and surplus-sharing MVP for kitchens and community organizations. It brings daily kitchen activity, donation listings, and pickup handoffs into one simple workspace—helping teams understand what they prepare, identify safe surplus, and coordinate where it goes.
+
+**Live demo:** [foodwise-pl2y.onrender.com](https://foodwise-pl2y.onrender.com) · **API reference:** [Interactive API docs](https://foodwise-pl2y.onrender.com/docs)
+
+> The hosted demo runs on Render’s free plan with local SQLite storage. It is intended for demonstration; data may not persist if the service is recreated.
+
+## What you can do
+
+- Record food production and waste, including a reason for waste.
+- Review inventory and remaining quantities.
+- List safe food surplus for donation.
+- Let community organizations request listed donations.
+- Track a request through pickup and delivery.
+- View activity summaries, waste trends, and a simple rolling-average planning hint.
+
+## How it works
+
+The responsive website is served by a FastAPI application. Its JavaScript dashboard calls the app’s REST API; the API reads and writes records using SQLAlchemy and a local SQLite database by default. FastAPI also provides interactive API documentation at `/docs`.
+
+The prediction shown in the MVP is a transparent rolling-average baseline, not a trained AI model. It can serve as a foundation for a future model once sufficient historical data is available.
+
+## Technology
+
+| Layer | Technology |
+| --- | --- |
+| User interface | HTML, CSS, JavaScript |
+| API and application server | Python, FastAPI, Uvicorn |
+| Database access | SQLAlchemy |
+| Default database | SQLite |
+| Optional database | MySQL 8 via PyMySQL |
+| Container | Docker |
+| Hosting | Render |
 
 ## Run locally
 
-On macOS/Linux, extract the ZIP, open a terminal in `foodwise-backend`, and run `sh start.sh`. The launcher creates a virtual environment, installs dependencies, and starts the app. Then open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) for the FoodWise landing page. Choose **Open dashboard** to reach the operations workspace; the API docs are at `/docs`. Keep the terminal window open while using the app; press `Ctrl+C` to stop it.
+### Requirements
 
-Alternatively, start it manually:
+- Python 3.10 or newer
+- Git (if cloning the repository)
 
-```bash
-cd foodwise-backend
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+### Windows PowerShell
+
+```powershell
+git clone https://github.com/gufrxn999/FoodWise-MVP.git
+cd FoodWise-MVP\foodwise-backend
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --reload
 ```
 
-The default configuration uses a local SQLite database and seeds a donor, an NGO, and three food items on first start. For MySQL 8, set `DATABASE_URL=mysql://...` (and the `DB_*` settings if needed) in `foodwise-backend/.env`.
+### macOS or Linux
 
-## Implemented API surface
+```bash
+git clone https://github.com/gufrxn999/FoodWise-MVP.git
+cd FoodWise-MVP/foodwise-backend
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --reload
+```
 
-- `POST /api/production-records` records production and calculates the safe-until time.
-- `GET /api/inventory` summarizes produced, wasted, and remaining quantities.
-- `POST /api/waste-records` records waste with a reason.
-- `GET|POST /api/donations` lists surplus and creates donation listings.
-- `POST /api/donation-requests` lets an NGO request available surplus.
-- `PATCH /api/deliveries/{request_id}` moves a request through pickup/delivery states.
-- `GET /api/analytics/summary`, `/api/analytics/waste-trend`, and `/api/predictions/waste` power the dashboard.
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) for the landing page and dashboard. Open [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) to explore the API. Stop the local server with `Ctrl+C`.
 
-The forecast intentionally starts with a transparent rolling-average baseline. Historical data can be used to add the planned time-based scikit-learn training pipeline without changing the frontend contract.
+On first start, the app creates its database tables and seeds demo organizations and food items. The default SQLite file is created in the backend directory.
 
-## Public deployment
+## API overview
 
-The repository includes a Render Blueprint and Dockerfile. Push the project to GitHub, create a new Blueprint in Render, and select this repository. Render will build the service and provide a public `*.onrender.com` URL; the dashboard opens at that URL and the API docs remain at `/docs`. The included free plan uses local SQLite storage, which is suitable for a demo but may reset when the service is recreated. For durable production data, configure a managed MySQL database and set the matching `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` environment variables.
+All endpoints below are available under `/api` unless shown otherwise.
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| `GET`, `POST` | `/organizations` | List and create organizations |
+| `GET`, `POST` | `/food-items` | List and create food items |
+| `POST` | `/production-records` | Record production |
+| `POST` | `/waste-records` | Record waste |
+| `GET` | `/inventory` | Summarize quantities by food item |
+| `GET`, `POST` | `/donations` | List available surplus and create listings |
+| `GET`, `POST` | `/donation-requests` | View requests and request a donation |
+| `PATCH` | `/deliveries/{request_id}` | Update pickup or delivery status |
+| `GET` | `/analytics/summary` | Read dashboard summary metrics |
+| `GET` | `/analytics/waste-trend` | Read waste history |
+| `GET` | `/predictions/waste` | Get the baseline planning estimate |
+| `GET` | `/health` | Check service health |
+
+The API supports creating, reading, and updating the workflows above. Delete endpoints are not currently part of this MVP.
+
+## Database configuration
+
+SQLite is used automatically for local development. To use MySQL, set `DATABASE_URL` in `foodwise-backend/.env`, for example:
+
+```env
+DATABASE_URL=mysql+pymysql://USER:PASSWORD@HOST:3306/DATABASE
+```
+
+Keep credentials private and do not commit `.env` files.
+
+## Deployment
+
+The repository includes a Render Blueprint (`render.yaml`) and a Dockerfile in `foodwise-backend/`. To deploy, create a new Blueprint in Render and connect this GitHub repository. Render builds the container and provides a public URL; the landing page, dashboard, health endpoint, and API docs are served by the same app.
+
+For deployments that need durable data, configure a managed database and point `DATABASE_URL` to it. The included free-plan SQLite setup is suitable for demos, not dependable long-term storage.
+
+## Project status
+
+FoodWise is a working MVP and demonstration project. It includes an operational dashboard and API workflows, but it is not a production food-safety certification system. Donors remain responsible for confirming food is safe and suitable before listing it.
