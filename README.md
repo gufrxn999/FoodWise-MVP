@@ -4,7 +4,7 @@ FoodWise is an AI-assisted food surplus and redistribution system for food busin
 
 ## Run locally
 
-On macOS/Linux, extract the ZIP, open a terminal in `foodwise-backend`, and run `sh start.sh`. The launcher creates a virtual environment, installs dependencies, and starts the app. Then open [http://127.0.0.1:8000/ui/](http://127.0.0.1:8000/ui/). Keep the terminal window open while using the dashboard; press `Ctrl+C` to stop it.
+On macOS/Linux, extract the ZIP, open a terminal in `foodwise-backend`, and run `sh start.sh`. The launcher creates a virtual environment, installs dependencies, and starts the app. Then open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) for the FoodWise landing page. Choose **Open dashboard** to reach the operations workspace; the API docs are at `/docs`. Keep the terminal window open while using the app; press `Ctrl+C` to stop it.
 
 Alternatively, start it manually:
 
