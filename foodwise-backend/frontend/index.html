@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FoodWise dashboard</title><link rel="stylesheet" href="/ui/styles.css"></head>
+<body>
+<header class="topbar"><div><span class="eyebrow">FOODWISE</span><h1>From surplus to shared meals</h1><p>Track what your kitchen makes, saves, donates, and learns.</p></div><a class="api-link" href="/docs" target="_blank">API docs ↗</a></header>
+<main class="shell">
+  <section class="cards" id="summary"></section>
+  <section class="grid two"><article class="panel"><div class="panel-head"><div><span class="eyebrow">OPERATIONS</span><h2>Log today's activity</h2></div></div><form id="activity-form"><label>Food item<select id="food-item" required></select></label><label>Quantity (kg)<input id="quantity" type="number" step="0.1" min="0.1" required></label><label>Action<select id="action"><option value="production">Produced</option><option value="waste">Wasted</option></select></label><label id="reason-wrap" class="hidden">Reason<input id="reason" placeholder="e.g. passed safe window"></label><button>Save activity</button><p class="form-message" id="activity-message"></p></form></article><article class="panel"><div class="panel-head"><div><span class="eyebrow">PREDICTION</span><h2>Tomorrow's planning hint</h2></div></div><div class="prediction" id="prediction"><div class="spark">⌁</div><div><strong>Loading forecast...</strong><p>Based on recent waste history.</p></div></div><div class="trend" id="trend"></div></article></section>
+  <section class="grid two"><article class="panel"><div class="panel-head"><div><span class="eyebrow">SURPLUS</span><h2>Available donations</h2></div><button class="secondary" id="refresh">Refresh</button></div><div id="donations" class="list"></div></article><article class="panel"><div class="panel-head"><div><span class="eyebrow">INVENTORY</span><h2>Food at a glance</h2></div></div><div id="inventory" class="list"></div></article></section>
+</main><div class="toast" id="toast"></div><script src="/ui/app.js"></script>
+</body></html>

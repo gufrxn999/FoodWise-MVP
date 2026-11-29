@@ -1,0 +1,7 @@
+fastapi>=0.110,<1.0
+uvicorn>=0.29,<1.0
+SQLAlchemy>=2.0,<2.1
+PyMySQL>=1.1,<2.0
+cryptography>=42.0          # required by PyMySQL for MySQL 8 (caching_sha2_password) logins
+pydantic-settings>=2.2,<3.0
+python-multipart>=0.0.9,<1.0

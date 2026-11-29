@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: foodwise
+    runtime: docker
+    rootDir: foodwise-backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./foodwise.db
