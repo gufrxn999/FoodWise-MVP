@@ -36,6 +36,7 @@ class DonationIn(BaseModel):
     food_item_id: int
     quantity: float = Field(gt=0)
     available_until: datetime
+    safety_confirmed: bool = False
 
 class DonationRequestIn(BaseModel):
     donation_id: int
@@ -90,9 +91,19 @@ def inventory(db: Session = Depends(get_db)):
 
 @router.post("/donations", status_code=201)
 def create_donation(payload: DonationIn, db: Session = Depends(get_db)):
+    if not payload.safety_confirmed:
+        raise HTTPException(400, "Confirm the food is safe and suitable before listing it")
     item = db.get(FoodItem, payload.food_item_id)
     if not item: raise HTTPException(404, "Food item not found")
-    obj = Donation(**payload.model_dump()); db.add(obj); db.commit(); db.refresh(obj)
+    if payload.available_until <= datetime.utcnow():
+        raise HTTPException(400, "Availability must end in the future")
+    produced = db.scalar(select(func.coalesce(func.sum(ProductionRecord.quantity), 0)).where(ProductionRecord.food_item_id == item.id)) or 0
+    wasted = db.scalar(select(func.coalesce(func.sum(WasteRecord.quantity), 0)).where(WasteRecord.food_item_id == item.id)) or 0
+    already_listed = db.scalar(select(func.coalesce(func.sum(Donation.quantity), 0)).where(Donation.food_item_id == item.id, Donation.status.in_(["available", "requested"]))) or 0
+    available = max(float(produced) - float(wasted) - float(already_listed), 0)
+    if payload.quantity > available:
+        raise HTTPException(400, f"Only {available:g} kg is currently available to donate")
+    obj = Donation(**payload.model_dump(exclude={"safety_confirmed"})); db.add(obj); db.commit(); db.refresh(obj)
     return {"id": obj.id, "item": item.name, "food_item_id": obj.food_item_id, "quantity": obj.quantity, "available_until": obj.available_until, "status": obj.status}
 
 @router.get("/donations")
@@ -105,14 +116,30 @@ def donations(status: str | None = Query(None), db: Session = Depends(get_db)):
 def create_request(payload: DonationRequestIn, db: Session = Depends(get_db)):
     donation = db.get(Donation, payload.donation_id); ngo = db.get(Organization, payload.ngo_id)
     if not donation or not ngo or ngo.type != "ngo": raise HTTPException(404, "Donation or NGO not found")
+    if donation.available_until <= datetime.utcnow(): raise HTTPException(400, "This donation has passed its safe availability window")
     if donation.status != "available" or payload.requested_qty > donation.quantity: raise HTTPException(400, "Donation is unavailable or quantity is too high")
     obj = DonationRequest(**payload.model_dump()); donation.status = "requested"; db.add(obj); db.commit(); db.refresh(obj)
     return {"id": obj.id, "donation_id": obj.donation_id, "ngo_id": obj.ngo_id, "requested_qty": obj.requested_qty, "status": obj.status}
+
+@router.get("/donation-requests")
+def donation_requests(db: Session = Depends(get_db)):
+    rows = db.scalars(select(DonationRequest).options(
+        joinedload(DonationRequest.donation).joinedload(Donation.food_item),
+        joinedload(DonationRequest.ngo), joinedload(DonationRequest.delivery),
+    ).order_by(DonationRequest.created_at.desc())).all()
+    return [{"id": r.id, "item": r.donation.food_item.name, "donor": r.donation.food_item.organization.name,
+             "ngo": r.ngo.name, "quantity": r.requested_qty, "status": r.status,
+             "delivery_status": r.delivery.status if r.delivery else "requested",
+             "available_until": r.donation.available_until} for r in rows]
 
 @router.patch("/deliveries/{request_id}")
 def update_delivery(request_id: int, status: str = Query(..., pattern="^(scheduled|picked_up|delivered|cancelled)$"), db: Session = Depends(get_db)):
     req = db.get(DonationRequest, request_id)
     if not req: raise HTTPException(404, "Request not found")
+    allowed = {"requested": {"scheduled", "cancelled"}, "scheduled": {"picked_up", "cancelled"},
+               "picked_up": {"delivered", "cancelled"}, "delivered": set(), "cancelled": set()}
+    current = req.delivery.status if req.delivery else "requested"
+    if status not in allowed[current]: raise HTTPException(400, f"Cannot move a {current} request to {status}")
     delivery = req.delivery or DeliveryRecord(request_id=req.id)
     delivery.status = status; delivery.pickup_time = delivery.pickup_time or datetime.utcnow()
     if status == "delivered": delivery.delivered_at = datetime.utcnow(); req.status = "fulfilled"; req.donation.status = "distributed"
