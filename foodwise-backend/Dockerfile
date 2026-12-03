@@ -10,7 +10,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app ./app
 COPY foodwise_model.py ./foodwise_model.py
 COPY model ./model
-COPY synthetic_data.csv ./synthetic_data.csv
+COPY foodwise_synthetic_data.csv ./synthetic_data.csv
 RUN python foodwise_model.py train --data synthetic_data.csv --model-path model/foodwise_model.joblib
 COPY frontend ./frontend
 
