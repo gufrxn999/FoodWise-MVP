@@ -5,3 +5,10 @@ PyMySQL>=1.1,<2.0
 cryptography>=42.0          # required by PyMySQL for MySQL 8 (caching_sha2_password) logins
 pydantic-settings>=2.2,<3.0
 python-multipart>=0.0.9,<1.0
+
+numpy
+pandas
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib
+
