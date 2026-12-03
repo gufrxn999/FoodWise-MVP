@@ -21,7 +21,7 @@ FoodWise is a food-waste tracking and surplus-sharing MVP for kitchens and commu
 
 The responsive website is served by a FastAPI application. Its JavaScript dashboard calls the app’s REST API; the API reads and writes records using SQLAlchemy and a local SQLite database by default. FastAPI also provides interactive API documentation at `/docs`.
 
-The prediction shown in the MVP is a transparent rolling-average baseline, not a trained AI model. It can serve as a foundation for a future model once sufficient historical data is available.
+The planning hint loads the included trained demand forecasting model and uses the latest seven production records for the selected food item. A transparent recent-production baseline is shown when there is not enough history. On a fresh demo database, seven days of sample production history are seeded so the forecast is ready to show.
 
 ## Technology
 
@@ -108,3 +108,4 @@ For deployments that need durable data, configure a managed database and point `
 ## Project status
 
 FoodWise is a working MVP and demonstration project. It includes an operational dashboard and API workflows, but it is not a production food-safety certification system. Donors remain responsible for confirming food is safe and suitable before listing it.
+
