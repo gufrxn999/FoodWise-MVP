@@ -1,0 +1,1010 @@
+date,item,weekday,is_holiday,produced,wasted,demand
+2026-01-01,Chapati,Thursday,yes,401.0,31.0,370.0
+2026-01-01,Dal Makhani,Thursday,yes,45.5,5.8,39.7
+2026-01-01,Veg Biryani,Thursday,yes,58.4,3.1,55.3
+2026-01-02,Chapati,Friday,no,391.0,55.0,336.0
+2026-01-02,Dal Makhani,Friday,no,50.4,6.2,44.2
+2026-01-02,Veg Biryani,Friday,no,73.9,5.9,68.0
+2026-01-03,Chapati,Saturday,yes,496.0,61.0,435.0
+2026-01-03,Dal Makhani,Saturday,yes,54.0,7.7,46.3
+2026-01-03,Veg Biryani,Saturday,yes,86.9,8.5,78.4
+2026-01-04,Chapati,Sunday,yes,422.0,28.0,394.0
+2026-01-04,Dal Makhani,Sunday,yes,60.2,7.6,52.6
+2026-01-04,Veg Biryani,Sunday,yes,84.4,9.0,75.4
+2026-01-05,Chapati,Monday,no,371.0,49.0,322.0
+2026-01-05,Dal Makhani,Monday,no,39.3,2.8,36.5
+2026-01-05,Veg Biryani,Monday,no,61.1,3.7,57.4
+2026-01-06,Chapati,Tuesday,no,401.0,52.0,349.0
+2026-01-06,Dal Makhani,Tuesday,no,43.0,4.6,38.4
+2026-01-06,Veg Biryani,Tuesday,no,56.3,7.7,48.6
+2026-01-07,Chapati,Wednesday,no,371.0,48.0,323.0
+2026-01-07,Dal Makhani,Wednesday,no,39.0,3.8,35.2
+2026-01-07,Veg Biryani,Wednesday,no,48.8,2.6,46.2
+2026-01-08,Chapati,Thursday,no,279.0,32.0,247.0
+2026-01-08,Dal Makhani,Thursday,no,42.9,3.8,39.1
+2026-01-08,Veg Biryani,Thursday,no,73.1,12.8,60.3
+2026-01-09,Chapati,Friday,no,371.0,26.0,345.0
+2026-01-09,Dal Makhani,Friday,no,45.3,3.4,41.9
+2026-01-09,Veg Biryani,Friday,no,69.7,6.4,63.3
+2026-01-10,Chapati,Saturday,yes,498.0,57.0,441.0
+2026-01-10,Dal Makhani,Saturday,yes,59.7,6.5,53.2
+2026-01-10,Veg Biryani,Saturday,yes,96.0,16.6,79.4
+2026-01-11,Chapati,Sunday,yes,469.0,67.0,402.0
+2026-01-11,Dal Makhani,Sunday,yes,55.6,6.7,48.9
+2026-01-11,Veg Biryani,Sunday,yes,75.3,4.3,71.0
+2026-01-12,Chapati,Monday,no,334.0,37.0,297.0
+2026-01-12,Dal Makhani,Monday,no,39.4,4.4,35.0
+2026-01-12,Veg Biryani,Monday,no,57.5,7.1,50.4
+2026-01-13,Chapati,Tuesday,no,399.0,59.0,340.0
+2026-01-13,Dal Makhani,Tuesday,no,53.4,7.4,46.0
+2026-01-13,Veg Biryani,Tuesday,no,55.8,5.9,49.9
+2026-01-14,Chapati,Wednesday,no,479.0,46.0,433.0
+2026-01-14,Dal Makhani,Wednesday,no,48.8,7.4,41.4
+2026-01-14,Veg Biryani,Wednesday,no,63.2,11.2,52.0
+2026-01-15,Chapati,Thursday,no,396.0,24.0,372.0
+2026-01-15,Dal Makhani,Thursday,no,48.0,6.0,42.0
+2026-01-15,Veg Biryani,Thursday,no,65.6,5.9,59.7
+2026-01-16,Chapati,Friday,no,437.0,25.0,412.0
+2026-01-16,Dal Makhani,Friday,no,42.8,4.7,38.1
+2026-01-16,Veg Biryani,Friday,no,77.1,12.7,64.4
+2026-01-17,Chapati,Saturday,yes,471.0,34.0,437.0
+2026-01-17,Dal Makhani,Saturday,yes,55.8,6.2,49.6
+2026-01-17,Veg Biryani,Saturday,yes,103.5,18.4,85.1
+2026-01-18,Chapati,Sunday,yes,481.0,69.0,412.0
+2026-01-18,Dal Makhani,Sunday,yes,59.7,9.5,50.2
+2026-01-18,Veg Biryani,Sunday,yes,87.1,5.8,81.3
+2026-01-19,Chapati,Monday,no,308.0,38.0,270.0
+2026-01-19,Dal Makhani,Monday,no,42.8,7.1,35.7
+2026-01-19,Veg Biryani,Monday,no,52.2,6.5,45.7
+2026-01-20,Chapati,Tuesday,no,384.0,53.0,331.0
+2026-01-20,Dal Makhani,Tuesday,no,45.3,6.8,38.5
+2026-01-20,Veg Biryani,Tuesday,no,70.4,10.2,60.2
+2026-01-21,Chapati,Wednesday,no,384.0,33.0,351.0
+2026-01-21,Dal Makhani,Wednesday,no,55.4,7.4,48.0
+2026-01-21,Veg Biryani,Wednesday,no,50.8,5.3,45.5
+2026-01-22,Chapati,Thursday,no,403.0,46.0,357.0
+2026-01-22,Dal Makhani,Thursday,no,48.0,7.5,40.5
+2026-01-22,Veg Biryani,Thursday,no,53.5,3.3,50.2
+2026-01-23,Chapati,Friday,yes,455.0,59.0,396.0
+2026-01-23,Dal Makhani,Friday,yes,51.0,3.8,47.2
+2026-01-23,Veg Biryani,Friday,yes,65.1,7.3,57.8
+2026-01-24,Chapati,Saturday,yes,427.0,31.0,396.0
+2026-01-24,Dal Makhani,Saturday,yes,65.9,10.4,55.5
+2026-01-24,Veg Biryani,Saturday,yes,86.0,4.6,81.4
+2026-01-25,Chapati,Sunday,yes,473.0,53.0,420.0
+2026-01-25,Dal Makhani,Sunday,yes,56.5,3.2,53.3
+2026-01-25,Veg Biryani,Sunday,yes,99.0,17.6,81.4
+2026-01-26,Chapati,Monday,yes,404.0,46.0,358.0
+2026-01-26,Dal Makhani,Monday,yes,53.2,7.8,45.4
+2026-01-26,Veg Biryani,Monday,yes,71.7,12.4,59.3
+2026-01-27,Chapati,Tuesday,no,377.0,48.0,329.0
+2026-01-27,Dal Makhani,Tuesday,no,37.2,2.4,34.8
+2026-01-27,Veg Biryani,Tuesday,no,48.3,2.7,45.6
+2026-01-28,Chapati,Wednesday,no,389.0,46.0,343.0
+2026-01-28,Dal Makhani,Wednesday,no,47.7,6.9,40.8
+2026-01-28,Veg Biryani,Wednesday,no,56.1,4.3,51.8
+2026-01-29,Chapati,Thursday,no,385.0,23.0,362.0
+2026-01-29,Dal Makhani,Thursday,no,45.9,2.8,43.1
+2026-01-29,Veg Biryani,Thursday,no,65.5,8.1,57.4
+2026-01-30,Chapati,Friday,no,453.0,64.0,389.0
+2026-01-30,Dal Makhani,Friday,no,50.7,5.9,44.8
+2026-01-30,Veg Biryani,Friday,no,78.8,12.4,66.4
+2026-01-31,Chapati,Saturday,yes,479.0,54.0,425.0
+2026-01-31,Dal Makhani,Saturday,yes,69.0,10.5,58.5
+2026-01-31,Veg Biryani,Saturday,yes,112.2,19.6,92.6
+2026-02-01,Chapati,Sunday,yes,479.0,66.0,413.0
+2026-02-01,Dal Makhani,Sunday,yes,59.5,4.8,54.7
+2026-02-01,Veg Biryani,Sunday,yes,99.6,8.1,91.5
+2026-02-02,Chapati,Monday,no,378.0,33.0,345.0
+2026-02-02,Dal Makhani,Monday,no,44.4,7.3,37.1
+2026-02-02,Veg Biryani,Monday,no,56.0,5.7,50.3
+2026-02-03,Chapati,Tuesday,no,386.0,49.0,337.0
+2026-02-03,Dal Makhani,Tuesday,no,40.9,5.2,35.7
+2026-02-03,Veg Biryani,Tuesday,no,53.4,4.0,49.4
+2026-02-04,Chapati,Wednesday,no,343.0,19.0,324.0
+2026-02-04,Dal Makhani,Wednesday,no,45.1,6.2,38.9
+2026-02-04,Veg Biryani,Wednesday,no,62.5,8.8,53.7
+2026-02-05,Chapati,Thursday,no,385.0,35.0,350.0
+2026-02-05,Dal Makhani,Thursday,no,45.9,3.6,42.3
+2026-02-05,Veg Biryani,Thursday,no,66.8,9.8,57.0
+2026-02-06,Chapati,Friday,no,411.0,31.0,380.0
+2026-02-06,Dal Makhani,Friday,no,52.5,7.6,44.9
+2026-02-06,Veg Biryani,Friday,no,75.5,5.7,69.8
+2026-02-07,Chapati,Saturday,yes,465.0,63.0,402.0
+2026-02-07,Dal Makhani,Saturday,yes,58.6,4.4,54.2
+2026-02-07,Veg Biryani,Saturday,yes,91.2,11.1,80.1
+2026-02-08,Chapati,Sunday,yes,467.0,63.0,404.0
+2026-02-08,Dal Makhani,Sunday,yes,61.0,7.5,53.5
+2026-02-08,Veg Biryani,Sunday,yes,94.1,16.9,77.2
+2026-02-09,Chapati,Monday,no,303.0,17.0,286.0
+2026-02-09,Dal Makhani,Monday,no,43.4,7.0,36.4
+2026-02-09,Veg Biryani,Monday,no,46.9,5.1,41.8
+2026-02-10,Chapati,Tuesday,no,362.0,39.0,323.0
+2026-02-10,Dal Makhani,Tuesday,no,42.9,4.5,38.4
+2026-02-10,Veg Biryani,Tuesday,no,54.7,4.5,50.2
+2026-02-11,Chapati,Wednesday,no,381.0,52.0,329.0
+2026-02-11,Dal Makhani,Wednesday,no,46.9,3.4,43.5
+2026-02-11,Veg Biryani,Wednesday,no,64.1,11.4,52.7
+2026-02-12,Chapati,Thursday,no,455.0,56.0,399.0
+2026-02-12,Dal Makhani,Thursday,no,46.9,5.0,41.9
+2026-02-12,Veg Biryani,Thursday,no,68.1,7.9,60.2
+2026-02-13,Chapati,Friday,no,419.0,34.0,385.0
+2026-02-13,Dal Makhani,Friday,no,51.1,5.4,45.7
+2026-02-13,Veg Biryani,Friday,no,73.6,10.2,63.4
+2026-02-14,Chapati,Saturday,yes,488.0,72.0,416.0
+2026-02-14,Dal Makhani,Saturday,yes,58.9,7.3,51.6
+2026-02-14,Veg Biryani,Saturday,yes,93.1,12.7,80.4
+2026-02-15,Chapati,Sunday,yes,448.0,45.0,403.0
+2026-02-15,Dal Makhani,Sunday,yes,54.8,5.8,49.0
+2026-02-15,Veg Biryani,Sunday,yes,96.8,9.5,87.3
+2026-02-16,Chapati,Monday,no,326.0,20.0,306.0
+2026-02-16,Dal Makhani,Monday,no,45.3,5.6,39.7
+2026-02-16,Veg Biryani,Monday,no,57.4,10.1,47.3
+2026-02-17,Chapati,Tuesday,no,339.0,22.0,317.0
+2026-02-17,Dal Makhani,Tuesday,no,45.7,6.0,39.7
+2026-02-17,Veg Biryani,Tuesday,no,58.5,9.3,49.2
+2026-02-18,Chapati,Wednesday,no,352.0,26.0,326.0
+2026-02-18,Dal Makhani,Wednesday,no,47.3,6.9,40.4
+2026-02-18,Veg Biryani,Wednesday,no,60.0,6.8,53.2
+2026-02-19,Chapati,Thursday,no,387.0,35.0,352.0
+2026-02-19,Dal Makhani,Thursday,no,50.3,6.5,43.8
+2026-02-19,Veg Biryani,Thursday,no,56.8,3.8,53.0
+2026-02-20,Chapati,Friday,no,409.0,27.0,382.0
+2026-02-20,Dal Makhani,Friday,no,60.0,8.4,51.6
+2026-02-20,Veg Biryani,Friday,no,81.8,12.3,69.5
+2026-02-21,Chapati,Saturday,yes,506.0,69.0,437.0
+2026-02-21,Dal Makhani,Saturday,yes,62.0,7.2,54.8
+2026-02-21,Veg Biryani,Saturday,yes,88.2,5.7,82.5
+2026-02-22,Chapati,Sunday,yes,479.0,57.0,422.0
+2026-02-22,Dal Makhani,Sunday,yes,58.1,5.5,52.6
+2026-02-22,Veg Biryani,Sunday,yes,82.2,6.3,75.9
+2026-02-23,Chapati,Monday,no,300.0,45.0,255.0
+2026-02-23,Dal Makhani,Monday,no,36.2,2.6,33.6
+2026-02-23,Veg Biryani,Monday,no,54.5,9.1,45.4
+2026-02-24,Chapati,Tuesday,no,331.0,30.0,301.0
+2026-02-24,Dal Makhani,Tuesday,no,40.1,2.5,37.6
+2026-02-24,Veg Biryani,Tuesday,no,52.4,3.9,48.5
+2026-02-25,Chapati,Wednesday,no,358.0,38.0,320.0
+2026-02-25,Dal Makhani,Wednesday,no,40.1,3.1,37.0
+2026-02-25,Veg Biryani,Wednesday,no,55.5,3.9,51.6
+2026-02-26,Chapati,Thursday,no,370.0,29.0,341.0
+2026-02-26,Dal Makhani,Thursday,no,42.3,2.5,39.8
+2026-02-26,Veg Biryani,Thursday,no,55.9,3.7,52.2
+2026-02-27,Chapati,Friday,no,425.0,64.0,361.0
+2026-02-27,Dal Makhani,Friday,no,43.7,4.4,39.3
+2026-02-27,Veg Biryani,Friday,no,63.8,3.7,60.1
+2026-02-28,Chapati,Saturday,yes,454.0,37.0,417.0
+2026-02-28,Dal Makhani,Saturday,yes,61.1,4.4,56.7
+2026-02-28,Veg Biryani,Saturday,yes,93.1,14.0,79.1
+2026-03-01,Chapati,Sunday,yes,476.0,57.0,419.0
+2026-03-01,Dal Makhani,Sunday,yes,52.2,8.7,43.5
+2026-03-01,Veg Biryani,Sunday,yes,94.6,15.1,79.5
+2026-03-02,Chapati,Monday,no,325.0,40.0,285.0
+2026-03-02,Dal Makhani,Monday,no,43.2,5.8,37.4
+2026-03-02,Veg Biryani,Monday,no,49.1,3.6,45.5
+2026-03-03,Chapati,Tuesday,no,350.0,35.0,315.0
+2026-03-03,Dal Makhani,Tuesday,no,38.2,5.0,33.2
+2026-03-03,Veg Biryani,Tuesday,no,50.6,4.2,46.4
+2026-03-04,Chapati,Wednesday,yes,425.0,52.0,373.0
+2026-03-04,Dal Makhani,Wednesday,yes,49.3,5.8,43.5
+2026-03-04,Veg Biryani,Wednesday,yes,62.9,5.5,57.4
+2026-03-05,Chapati,Thursday,no,406.0,47.0,359.0
+2026-03-05,Dal Makhani,Thursday,no,47.3,7.1,40.2
+2026-03-05,Veg Biryani,Thursday,no,58.5,5.4,53.1
+2026-03-06,Chapati,Friday,no,391.0,24.0,367.0
+2026-03-06,Dal Makhani,Friday,no,56.9,8.6,48.3
+2026-03-06,Veg Biryani,Friday,no,69.1,10.5,58.6
+2026-03-07,Chapati,Saturday,yes,538.0,27.0,511.0
+2026-03-07,Dal Makhani,Saturday,yes,64.6,7.1,57.5
+2026-03-07,Veg Biryani,Saturday,yes,93.0,12.8,80.2
+2026-03-08,Chapati,Sunday,yes,474.0,65.0,409.0
+2026-03-08,Dal Makhani,Sunday,yes,60.5,8.6,51.9
+2026-03-08,Veg Biryani,Sunday,yes,100.8,13.5,87.3
+2026-03-09,Chapati,Monday,no,364.0,45.0,319.0
+2026-03-09,Dal Makhani,Monday,no,39.5,3.0,36.5
+2026-03-09,Veg Biryani,Monday,no,54.0,8.4,45.6
+2026-03-10,Chapati,Tuesday,no,402.0,59.0,343.0
+2026-03-10,Dal Makhani,Tuesday,no,37.6,2.3,35.3
+2026-03-10,Veg Biryani,Tuesday,no,53.3,2.7,50.6
+2026-03-11,Chapati,Wednesday,no,356.0,21.0,335.0
+2026-03-11,Dal Makhani,Wednesday,no,41.3,4.7,36.6
+2026-03-11,Veg Biryani,Wednesday,no,52.7,5.6,47.1
+2026-03-12,Chapati,Thursday,no,321.0,32.0,289.0
+2026-03-12,Dal Makhani,Thursday,no,44.9,3.0,41.9
+2026-03-12,Veg Biryani,Thursday,no,65.2,10.5,54.7
+2026-03-13,Chapati,Friday,no,410.0,41.0,369.0
+2026-03-13,Dal Makhani,Friday,no,45.2,5.9,39.3
+2026-03-13,Veg Biryani,Friday,no,78.7,12.3,66.4
+2026-03-14,Chapati,Saturday,yes,463.0,66.0,397.0
+2026-03-14,Dal Makhani,Saturday,yes,56.7,8.1,48.6
+2026-03-14,Veg Biryani,Saturday,yes,97.8,16.2,81.6
+2026-03-15,Chapati,Sunday,yes,402.0,33.0,369.0
+2026-03-15,Dal Makhani,Sunday,yes,53.6,6.4,47.2
+2026-03-15,Veg Biryani,Sunday,yes,79.2,8.4,70.8
+2026-03-16,Chapati,Monday,no,315.0,30.0,285.0
+2026-03-16,Dal Makhani,Monday,no,40.0,4.5,35.5
+2026-03-16,Veg Biryani,Monday,no,52.9,9.2,43.7
+2026-03-17,Chapati,Tuesday,no,357.0,34.0,323.0
+2026-03-17,Dal Makhani,Tuesday,no,41.8,4.8,37.0
+2026-03-17,Veg Biryani,Tuesday,no,48.4,4.4,44.0
+2026-03-18,Chapati,Wednesday,no,378.0,49.0,329.0
+2026-03-18,Dal Makhani,Wednesday,no,45.0,6.8,38.2
+2026-03-18,Veg Biryani,Wednesday,no,55.4,3.1,52.3
+2026-03-19,Chapati,Thursday,no,372.0,43.0,329.0
+2026-03-19,Dal Makhani,Thursday,no,41.9,5.0,36.9
+2026-03-19,Veg Biryani,Thursday,no,61.5,9.9,51.6
+2026-03-20,Chapati,Friday,no,370.0,33.0,337.0
+2026-03-20,Dal Makhani,Friday,no,50.4,8.0,42.4
+2026-03-20,Veg Biryani,Friday,no,66.3,4.9,61.4
+2026-03-21,Chapati,Saturday,yes,466.0,48.0,418.0
+2026-03-21,Dal Makhani,Saturday,yes,59.0,5.7,53.3
+2026-03-21,Veg Biryani,Saturday,yes,101.5,17.3,84.2
+2026-03-22,Chapati,Sunday,yes,452.0,47.0,405.0
+2026-03-22,Dal Makhani,Sunday,yes,50.4,8.0,42.4
+2026-03-22,Veg Biryani,Sunday,yes,91.9,14.6,77.3
+2026-03-23,Chapati,Monday,no,370.0,51.0,319.0
+2026-03-23,Dal Makhani,Monday,no,41.9,5.3,36.6
+2026-03-23,Veg Biryani,Monday,no,52.9,9.3,43.6
+2026-03-24,Chapati,Tuesday,no,373.0,56.0,317.0
+2026-03-24,Dal Makhani,Tuesday,no,41.8,5.7,36.1
+2026-03-24,Veg Biryani,Tuesday,no,53.6,5.9,47.7
+2026-03-25,Chapati,Wednesday,no,386.0,43.0,343.0
+2026-03-25,Dal Makhani,Wednesday,no,50.6,6.5,44.1
+2026-03-25,Veg Biryani,Wednesday,no,58.1,8.9,49.2
+2026-03-26,Chapati,Thursday,yes,367.0,32.0,335.0
+2026-03-26,Dal Makhani,Thursday,yes,49.8,7.8,42.0
+2026-03-26,Veg Biryani,Thursday,yes,56.8,4.5,52.3
+2026-03-27,Chapati,Friday,no,370.0,22.0,348.0
+2026-03-27,Dal Makhani,Friday,no,42.9,6.2,36.7
+2026-03-27,Veg Biryani,Friday,no,71.9,12.9,59.0
+2026-03-28,Chapati,Saturday,yes,484.0,57.0,427.0
+2026-03-28,Dal Makhani,Saturday,yes,56.2,7.9,48.3
+2026-03-28,Veg Biryani,Saturday,yes,89.5,10.9,78.6
+2026-03-29,Chapati,Sunday,yes,434.0,44.0,390.0
+2026-03-29,Dal Makhani,Sunday,yes,52.6,6.9,45.7
+2026-03-29,Veg Biryani,Sunday,yes,84.7,8.9,75.8
+2026-03-30,Chapati,Monday,no,336.0,24.0,312.0
+2026-03-30,Dal Makhani,Monday,no,47.8,4.4,43.4
+2026-03-30,Veg Biryani,Monday,no,43.9,3.3,40.6
+2026-03-31,Chapati,Tuesday,yes,383.0,43.0,340.0
+2026-03-31,Dal Makhani,Tuesday,yes,46.8,4.6,42.2
+2026-03-31,Veg Biryani,Tuesday,yes,55.6,6.5,49.1
+2026-04-01,Chapati,Wednesday,no,392.0,56.0,336.0
+2026-04-01,Dal Makhani,Wednesday,no,41.5,6.0,35.5
+2026-04-01,Veg Biryani,Wednesday,no,55.4,7.9,47.5
+2026-04-02,Chapati,Thursday,no,416.0,50.0,366.0
+2026-04-02,Dal Makhani,Thursday,no,52.0,5.8,46.2
+2026-04-02,Veg Biryani,Thursday,no,61.7,6.5,55.2
+2026-04-03,Chapati,Friday,yes,483.0,46.0,437.0
+2026-04-03,Dal Makhani,Friday,yes,49.7,7.3,42.4
+2026-04-03,Veg Biryani,Friday,yes,72.1,10.7,61.4
+2026-04-04,Chapati,Saturday,yes,462.0,46.0,416.0
+2026-04-04,Dal Makhani,Saturday,yes,63.2,9.3,53.9
+2026-04-04,Veg Biryani,Saturday,yes,87.7,10.1,77.6
+2026-04-05,Chapati,Sunday,yes,462.0,51.0,411.0
+2026-04-05,Dal Makhani,Sunday,yes,53.4,3.3,50.1
+2026-04-05,Veg Biryani,Sunday,yes,79.2,9.0,70.2
+2026-04-06,Chapati,Monday,no,339.0,47.0,292.0
+2026-04-06,Dal Makhani,Monday,no,32.3,2.3,30.0
+2026-04-06,Veg Biryani,Monday,no,50.9,8.6,42.3
+2026-04-07,Chapati,Tuesday,no,306.0,24.0,282.0
+2026-04-07,Dal Makhani,Tuesday,no,38.9,5.6,33.3
+2026-04-07,Veg Biryani,Tuesday,no,46.5,4.1,42.4
+2026-04-08,Chapati,Wednesday,no,324.0,47.0,277.0
+2026-04-08,Dal Makhani,Wednesday,no,37.9,5.6,32.3
+2026-04-08,Veg Biryani,Wednesday,no,53.7,9.3,44.4
+2026-04-09,Chapati,Thursday,no,345.0,35.0,310.0
+2026-04-09,Dal Makhani,Thursday,no,40.3,5.2,35.1
+2026-04-09,Veg Biryani,Thursday,no,57.5,9.3,48.2
+2026-04-10,Chapati,Friday,no,389.0,36.0,353.0
+2026-04-10,Dal Makhani,Friday,no,37.5,4.4,33.1
+2026-04-10,Veg Biryani,Friday,no,64.4,4.6,59.8
+2026-04-11,Chapati,Saturday,yes,387.0,40.0,347.0
+2026-04-11,Dal Makhani,Saturday,yes,42.6,4.4,38.2
+2026-04-11,Veg Biryani,Saturday,yes,79.6,6.3,73.3
+2026-04-12,Chapati,Sunday,yes,442.0,57.0,385.0
+2026-04-12,Dal Makhani,Sunday,yes,49.9,4.3,45.6
+2026-04-12,Veg Biryani,Sunday,yes,85.9,14.0,71.9
+2026-04-13,Chapati,Monday,no,338.0,47.0,291.0
+2026-04-13,Dal Makhani,Monday,no,36.7,5.6,31.1
+2026-04-13,Veg Biryani,Monday,no,57.1,9.4,47.7
+2026-04-14,Chapati,Tuesday,yes,416.0,34.0,382.0
+2026-04-14,Dal Makhani,Tuesday,yes,49.6,5.1,44.5
+2026-04-14,Veg Biryani,Tuesday,yes,66.5,10.1,56.4
+2026-04-15,Chapati,Wednesday,no,393.0,48.0,345.0
+2026-04-15,Dal Makhani,Wednesday,no,40.6,3.2,37.4
+2026-04-15,Veg Biryani,Wednesday,no,60.6,10.5,50.1
+2026-04-16,Chapati,Thursday,no,377.0,56.0,321.0
+2026-04-16,Dal Makhani,Thursday,no,44.6,6.2,38.4
+2026-04-16,Veg Biryani,Thursday,no,55.9,9.3,46.6
+2026-04-17,Chapati,Friday,no,408.0,62.0,346.0
+2026-04-17,Dal Makhani,Friday,no,56.2,5.2,51.0
+2026-04-17,Veg Biryani,Friday,no,70.7,11.3,59.4
+2026-04-18,Chapati,Saturday,yes,442.0,41.0,401.0
+2026-04-18,Dal Makhani,Saturday,yes,54.2,6.7,47.5
+2026-04-18,Veg Biryani,Saturday,yes,71.5,5.9,65.6
+2026-04-19,Chapati,Sunday,yes,427.0,46.0,381.0
+2026-04-19,Dal Makhani,Sunday,yes,51.0,8.1,42.9
+2026-04-19,Veg Biryani,Sunday,yes,82.2,10.7,71.5
+2026-04-20,Chapati,Monday,no,336.0,42.0,294.0
+2026-04-20,Dal Makhani,Monday,no,41.2,4.1,37.1
+2026-04-20,Veg Biryani,Monday,no,52.2,8.9,43.3
+2026-04-21,Chapati,Tuesday,no,332.0,25.0,307.0
+2026-04-21,Dal Makhani,Tuesday,no,33.9,2.0,31.9
+2026-04-21,Veg Biryani,Tuesday,no,54.1,7.7,46.4
+2026-04-22,Chapati,Wednesday,no,356.0,54.0,302.0
+2026-04-22,Dal Makhani,Wednesday,no,38.3,3.7,34.6
+2026-04-22,Veg Biryani,Wednesday,no,55.9,8.7,47.2
+2026-04-23,Chapati,Thursday,no,329.0,21.0,308.0
+2026-04-23,Dal Makhani,Thursday,no,43.2,6.1,37.1
+2026-04-23,Veg Biryani,Thursday,no,56.7,9.7,47.0
+2026-04-24,Chapati,Friday,no,404.0,42.0,362.0
+2026-04-24,Dal Makhani,Friday,no,47.1,7.4,39.7
+2026-04-24,Veg Biryani,Friday,no,76.0,10.4,65.6
+2026-04-25,Chapati,Saturday,yes,332.0,37.0,295.0
+2026-04-25,Dal Makhani,Saturday,yes,51.3,8.1,43.2
+2026-04-25,Veg Biryani,Saturday,yes,97.1,6.0,91.1
+2026-04-26,Chapati,Sunday,yes,401.0,36.0,365.0
+2026-04-26,Dal Makhani,Sunday,yes,51.7,6.5,45.2
+2026-04-26,Veg Biryani,Sunday,yes,78.7,7.0,71.7
+2026-04-27,Chapati,Monday,no,310.0,40.0,270.0
+2026-04-27,Dal Makhani,Monday,no,35.9,3.1,32.8
+2026-04-27,Veg Biryani,Monday,no,48.7,8.7,40.0
+2026-04-28,Chapati,Tuesday,no,323.0,30.0,293.0
+2026-04-28,Dal Makhani,Tuesday,no,42.6,6.6,36.0
+2026-04-28,Veg Biryani,Tuesday,no,54.0,8.3,45.7
+2026-04-29,Chapati,Wednesday,no,274.0,23.0,251.0
+2026-04-29,Dal Makhani,Wednesday,no,43.0,6.3,36.7
+2026-04-29,Veg Biryani,Wednesday,no,51.5,7.2,44.3
+2026-04-30,Chapati,Thursday,no,379.0,30.0,349.0
+2026-04-30,Dal Makhani,Thursday,no,44.1,5.0,39.1
+2026-04-30,Veg Biryani,Thursday,no,46.0,3.7,42.3
+2026-05-01,Chapati,Friday,yes,448.0,48.0,400.0
+2026-05-01,Dal Makhani,Friday,yes,58.1,8.6,49.5
+2026-05-01,Veg Biryani,Friday,yes,66.8,7.9,58.9
+2026-05-02,Chapati,Saturday,yes,436.0,26.0,410.0
+2026-05-02,Dal Makhani,Saturday,yes,51.5,4.1,47.4
+2026-05-02,Veg Biryani,Saturday,yes,86.1,14.2,71.9
+2026-05-03,Chapati,Sunday,yes,442.0,58.0,384.0
+2026-05-03,Dal Makhani,Sunday,yes,56.4,7.4,49.0
+2026-05-03,Veg Biryani,Sunday,yes,88.7,15.4,73.3
+2026-05-04,Chapati,Monday,no,326.0,24.0,302.0
+2026-05-04,Dal Makhani,Monday,no,37.0,4.0,33.0
+2026-05-04,Veg Biryani,Monday,no,45.7,3.9,41.8
+2026-05-05,Chapati,Tuesday,no,336.0,18.0,318.0
+2026-05-05,Dal Makhani,Tuesday,no,41.2,2.9,38.3
+2026-05-05,Veg Biryani,Tuesday,no,54.1,9.0,45.1
+2026-05-06,Chapati,Wednesday,no,404.0,56.0,348.0
+2026-05-06,Dal Makhani,Wednesday,no,39.5,2.6,36.9
+2026-05-06,Veg Biryani,Wednesday,no,56.5,8.7,47.8
+2026-05-07,Chapati,Thursday,no,369.0,50.0,319.0
+2026-05-07,Dal Makhani,Thursday,no,41.3,3.9,37.4
+2026-05-07,Veg Biryani,Thursday,no,61.6,3.2,58.4
+2026-05-08,Chapati,Friday,no,451.0,55.0,396.0
+2026-05-08,Dal Makhani,Friday,no,49.6,5.1,44.5
+2026-05-08,Veg Biryani,Friday,no,70.8,9.7,61.1
+2026-05-09,Chapati,Saturday,yes,461.0,67.0,394.0
+2026-05-09,Dal Makhani,Saturday,yes,56.5,4.6,51.9
+2026-05-09,Veg Biryani,Saturday,yes,76.6,8.9,67.7
+2026-05-10,Chapati,Sunday,yes,406.0,23.0,383.0
+2026-05-10,Dal Makhani,Sunday,yes,53.2,5.6,47.6
+2026-05-10,Veg Biryani,Sunday,yes,75.6,5.9,69.7
+2026-05-11,Chapati,Monday,no,328.0,40.0,288.0
+2026-05-11,Dal Makhani,Monday,no,37.5,5.7,31.8
+2026-05-11,Veg Biryani,Monday,no,44.6,4.4,40.2
+2026-05-12,Chapati,Tuesday,no,370.0,25.0,345.0
+2026-05-12,Dal Makhani,Tuesday,no,37.6,4.3,33.3
+2026-05-12,Veg Biryani,Tuesday,no,54.6,9.7,44.9
+2026-05-13,Chapati,Wednesday,no,301.0,17.0,284.0
+2026-05-13,Dal Makhani,Wednesday,no,36.1,5.2,30.9
+2026-05-13,Veg Biryani,Wednesday,no,49.0,4.7,44.3
+2026-05-14,Chapati,Thursday,no,351.0,42.0,309.0
+2026-05-14,Dal Makhani,Thursday,no,38.1,3.6,34.5
+2026-05-14,Veg Biryani,Thursday,no,53.6,3.3,50.3
+2026-05-15,Chapati,Friday,no,359.0,23.0,336.0
+2026-05-15,Dal Makhani,Friday,no,42.1,5.7,36.4
+2026-05-15,Veg Biryani,Friday,no,66.2,11.9,54.3
+2026-05-16,Chapati,Saturday,yes,429.0,51.0,378.0
+2026-05-16,Dal Makhani,Saturday,yes,58.1,9.3,48.8
+2026-05-16,Veg Biryani,Saturday,yes,87.4,14.0,73.4
+2026-05-17,Chapati,Sunday,yes,418.0,52.0,366.0
+2026-05-17,Dal Makhani,Sunday,yes,47.8,6.6,41.2
+2026-05-17,Veg Biryani,Sunday,yes,75.2,10.2,65.0
+2026-05-18,Chapati,Monday,no,314.0,46.0,268.0
+2026-05-18,Dal Makhani,Monday,no,34.5,2.5,32.0
+2026-05-18,Veg Biryani,Monday,no,46.1,5.6,40.5
+2026-05-19,Chapati,Tuesday,no,315.0,18.0,297.0
+2026-05-19,Dal Makhani,Tuesday,no,31.4,2.5,28.9
+2026-05-19,Veg Biryani,Tuesday,no,47.2,4.6,42.6
+2026-05-20,Chapati,Wednesday,no,427.0,59.0,368.0
+2026-05-20,Dal Makhani,Wednesday,no,45.4,5.8,39.6
+2026-05-20,Veg Biryani,Wednesday,no,56.4,8.8,47.6
+2026-05-21,Chapati,Thursday,no,388.0,34.0,354.0
+2026-05-21,Dal Makhani,Thursday,no,50.2,6.3,43.9
+2026-05-21,Veg Biryani,Thursday,no,62.5,5.3,57.2
+2026-05-22,Chapati,Friday,no,424.0,65.0,359.0
+2026-05-22,Dal Makhani,Friday,no,40.2,6.1,34.1
+2026-05-22,Veg Biryani,Friday,no,77.3,11.0,66.3
+2026-05-23,Chapati,Saturday,yes,473.0,54.0,419.0
+2026-05-23,Dal Makhani,Saturday,yes,63.0,9.1,53.9
+2026-05-23,Veg Biryani,Saturday,yes,86.6,13.2,73.4
+2026-05-24,Chapati,Sunday,yes,368.0,32.0,336.0
+2026-05-24,Dal Makhani,Sunday,yes,50.0,7.9,42.1
+2026-05-24,Veg Biryani,Sunday,yes,76.8,11.0,65.8
+2026-05-25,Chapati,Monday,no,310.0,21.0,289.0
+2026-05-25,Dal Makhani,Monday,no,36.5,6.0,30.5
+2026-05-25,Veg Biryani,Monday,no,45.4,5.8,39.6
+2026-05-26,Chapati,Tuesday,no,320.0,40.0,280.0
+2026-05-26,Dal Makhani,Tuesday,no,38.0,3.6,34.4
+2026-05-26,Veg Biryani,Tuesday,no,52.0,7.0,45.0
+2026-05-27,Chapati,Wednesday,yes,313.0,35.0,278.0
+2026-05-27,Dal Makhani,Wednesday,yes,44.8,3.7,41.1
+2026-05-27,Veg Biryani,Wednesday,yes,62.1,4.2,57.9
+2026-05-28,Chapati,Thursday,no,332.0,32.0,300.0
+2026-05-28,Dal Makhani,Thursday,no,38.2,2.5,35.7
+2026-05-28,Veg Biryani,Thursday,no,52.0,7.4,44.6
+2026-05-29,Chapati,Friday,no,383.0,47.0,336.0
+2026-05-29,Dal Makhani,Friday,no,42.6,2.5,40.1
+2026-05-29,Veg Biryani,Friday,no,60.2,6.4,53.8
+2026-05-30,Chapati,Saturday,yes,475.0,72.0,403.0
+2026-05-30,Dal Makhani,Saturday,yes,55.5,7.6,47.9
+2026-05-30,Veg Biryani,Saturday,yes,79.6,8.8,70.8
+2026-05-31,Chapati,Sunday,yes,394.0,29.0,365.0
+2026-05-31,Dal Makhani,Sunday,yes,60.1,9.4,50.7
+2026-05-31,Veg Biryani,Sunday,yes,96.8,15.5,81.3
+2026-06-01,Chapati,Monday,no,295.0,22.0,273.0
+2026-06-01,Dal Makhani,Monday,no,37.5,2.8,34.7
+2026-06-01,Veg Biryani,Monday,no,46.2,5.3,40.9
+2026-06-02,Chapati,Tuesday,no,341.0,47.0,294.0
+2026-06-02,Dal Makhani,Tuesday,no,35.4,4.1,31.3
+2026-06-02,Veg Biryani,Tuesday,no,56.0,9.6,46.4
+2026-06-03,Chapati,Wednesday,no,324.0,39.0,285.0
+2026-06-03,Dal Makhani,Wednesday,no,26.6,1.6,25.0
+2026-06-03,Veg Biryani,Wednesday,no,46.4,6.1,40.3
+2026-06-04,Chapati,Thursday,no,301.0,16.0,285.0
+2026-06-04,Dal Makhani,Thursday,no,39.4,2.8,36.6
+2026-06-04,Veg Biryani,Thursday,no,55.6,6.7,48.9
+2026-06-05,Chapati,Friday,no,349.0,34.0,315.0
+2026-06-05,Dal Makhani,Friday,no,44.7,5.3,39.4
+2026-06-05,Veg Biryani,Friday,no,56.2,6.6,49.6
+2026-06-06,Chapati,Saturday,yes,474.0,54.0,420.0
+2026-06-06,Dal Makhani,Saturday,yes,50.5,3.2,47.3
+2026-06-06,Veg Biryani,Saturday,yes,90.2,10.1,80.1
+2026-06-07,Chapati,Sunday,yes,454.0,60.0,394.0
+2026-06-07,Dal Makhani,Sunday,yes,51.5,6.8,44.7
+2026-06-07,Veg Biryani,Sunday,yes,78.4,4.9,73.5
+2026-06-08,Chapati,Monday,no,325.0,32.0,293.0
+2026-06-08,Dal Makhani,Monday,no,29.4,3.7,25.7
+2026-06-08,Veg Biryani,Monday,no,51.2,7.8,43.4
+2026-06-09,Chapati,Tuesday,no,332.0,43.0,289.0
+2026-06-09,Dal Makhani,Tuesday,no,39.3,3.4,35.9
+2026-06-09,Veg Biryani,Tuesday,no,47.3,6.1,41.2
+2026-06-10,Chapati,Wednesday,no,310.0,30.0,280.0
+2026-06-10,Dal Makhani,Wednesday,no,36.3,3.8,32.5
+2026-06-10,Veg Biryani,Wednesday,no,48.0,3.5,44.5
+2026-06-11,Chapati,Thursday,no,338.0,36.0,302.0
+2026-06-11,Dal Makhani,Thursday,no,39.5,4.8,34.7
+2026-06-11,Veg Biryani,Thursday,no,53.4,7.3,46.1
+2026-06-12,Chapati,Friday,no,357.0,34.0,323.0
+2026-06-12,Dal Makhani,Friday,no,50.0,5.3,44.7
+2026-06-12,Veg Biryani,Friday,no,58.3,4.8,53.5
+2026-06-13,Chapati,Saturday,yes,460.0,51.0,409.0
+2026-06-13,Dal Makhani,Saturday,yes,48.1,7.0,41.1
+2026-06-13,Veg Biryani,Saturday,yes,91.2,13.8,77.4
+2026-06-14,Chapati,Sunday,yes,395.0,46.0,349.0
+2026-06-14,Dal Makhani,Sunday,yes,49.6,3.4,46.2
+2026-06-14,Veg Biryani,Sunday,yes,93.7,7.6,86.1
+2026-06-15,Chapati,Monday,no,232.0,18.0,214.0
+2026-06-15,Dal Makhani,Monday,no,38.8,5.2,33.6
+2026-06-15,Veg Biryani,Monday,no,46.9,4.1,42.8
+2026-06-16,Chapati,Tuesday,no,302.0,24.0,278.0
+2026-06-16,Dal Makhani,Tuesday,no,36.5,2.9,33.6
+2026-06-16,Veg Biryani,Tuesday,no,61.2,11.0,50.2
+2026-06-17,Chapati,Wednesday,no,316.0,16.0,300.0
+2026-06-17,Dal Makhani,Wednesday,no,45.0,7.1,37.9
+2026-06-17,Veg Biryani,Wednesday,no,57.7,9.5,48.2
+2026-06-18,Chapati,Thursday,no,347.0,38.0,309.0
+2026-06-18,Dal Makhani,Thursday,no,40.6,5.7,34.9
+2026-06-18,Veg Biryani,Thursday,no,58.9,7.2,51.7
+2026-06-19,Chapati,Friday,no,376.0,28.0,348.0
+2026-06-19,Dal Makhani,Friday,no,46.2,5.4,40.8
+2026-06-19,Veg Biryani,Friday,no,62.9,7.0,55.9
+2026-06-20,Chapati,Saturday,yes,408.0,25.0,383.0
+2026-06-20,Dal Makhani,Saturday,yes,58.9,8.5,50.4
+2026-06-20,Veg Biryani,Saturday,yes,110.9,18.8,92.1
+2026-06-21,Chapati,Sunday,yes,420.0,64.0,356.0
+2026-06-21,Dal Makhani,Sunday,yes,57.0,9.0,48.0
+2026-06-21,Veg Biryani,Sunday,yes,78.4,7.4,71.0
+2026-06-22,Chapati,Monday,no,356.0,54.0,302.0
+2026-06-22,Dal Makhani,Monday,no,33.5,2.3,31.2
+2026-06-22,Veg Biryani,Monday,no,47.6,5.7,41.9
+2026-06-23,Chapati,Tuesday,no,348.0,25.0,323.0
+2026-06-23,Dal Makhani,Tuesday,no,37.5,2.2,35.3
+2026-06-23,Veg Biryani,Tuesday,no,51.6,7.8,43.8
+2026-06-24,Chapati,Wednesday,no,297.0,27.0,270.0
+2026-06-24,Dal Makhani,Wednesday,no,41.6,5.8,35.8
+2026-06-24,Veg Biryani,Wednesday,no,44.9,3.0,41.9
+2026-06-25,Chapati,Thursday,no,344.0,53.0,291.0
+2026-06-25,Dal Makhani,Thursday,no,36.3,3.4,32.9
+2026-06-25,Veg Biryani,Thursday,no,52.5,5.9,46.6
+2026-06-26,Chapati,Friday,yes,379.0,57.0,322.0
+2026-06-26,Dal Makhani,Friday,yes,49.2,5.2,44.0
+2026-06-26,Veg Biryani,Friday,yes,52.6,6.6,46.0
+2026-06-27,Chapati,Saturday,yes,447.0,50.0,397.0
+2026-06-27,Dal Makhani,Saturday,yes,57.5,6.4,51.1
+2026-06-27,Veg Biryani,Saturday,yes,79.3,5.9,73.4
+2026-06-28,Chapati,Sunday,yes,397.0,43.0,354.0
+2026-06-28,Dal Makhani,Sunday,yes,54.2,5.6,48.6
+2026-06-28,Veg Biryani,Sunday,yes,76.8,4.4,72.4
+2026-06-29,Chapati,Monday,no,310.0,21.0,289.0
+2026-06-29,Dal Makhani,Monday,no,37.6,5.1,32.5
+2026-06-29,Veg Biryani,Monday,no,44.5,2.3,42.2
+2026-06-30,Chapati,Tuesday,no,329.0,17.0,312.0
+2026-06-30,Dal Makhani,Tuesday,no,34.0,2.9,31.1
+2026-06-30,Veg Biryani,Tuesday,no,53.9,7.2,46.7
+2026-07-01,Chapati,Wednesday,no,376.0,19.0,357.0
+2026-07-01,Dal Makhani,Wednesday,no,40.5,6.3,34.2
+2026-07-01,Veg Biryani,Wednesday,no,53.0,3.1,49.9
+2026-07-02,Chapati,Thursday,no,340.0,19.0,321.0
+2026-07-02,Dal Makhani,Thursday,no,39.1,3.1,36.0
+2026-07-02,Veg Biryani,Thursday,no,55.4,2.7,52.7
+2026-07-03,Chapati,Friday,no,353.0,40.0,313.0
+2026-07-03,Dal Makhani,Friday,no,43.6,3.8,39.8
+2026-07-03,Veg Biryani,Friday,no,65.6,8.2,57.4
+2026-07-04,Chapati,Saturday,yes,502.0,57.0,445.0
+2026-07-04,Dal Makhani,Saturday,yes,59.8,9.7,50.1
+2026-07-04,Veg Biryani,Saturday,yes,88.7,12.4,76.3
+2026-07-05,Chapati,Sunday,yes,450.0,64.0,386.0
+2026-07-05,Dal Makhani,Sunday,yes,51.2,3.6,47.6
+2026-07-05,Veg Biryani,Sunday,yes,85.7,15.0,70.7
+2026-07-06,Chapati,Monday,no,335.0,29.0,306.0
+2026-07-06,Dal Makhani,Monday,no,40.4,5.8,34.6
+2026-07-06,Veg Biryani,Monday,no,45.8,5.3,40.5
+2026-07-07,Chapati,Tuesday,no,304.0,15.0,289.0
+2026-07-07,Dal Makhani,Tuesday,no,42.3,7.0,35.3
+2026-07-07,Veg Biryani,Tuesday,no,52.0,2.8,49.2
+2026-07-08,Chapati,Wednesday,no,307.0,42.0,265.0
+2026-07-08,Dal Makhani,Wednesday,no,34.8,2.3,32.5
+2026-07-08,Veg Biryani,Wednesday,no,50.9,2.6,48.3
+2026-07-09,Chapati,Thursday,no,309.0,30.0,279.0
+2026-07-09,Dal Makhani,Thursday,no,38.9,4.7,34.2
+2026-07-09,Veg Biryani,Thursday,no,48.0,6.4,41.6
+2026-07-10,Chapati,Friday,no,415.0,62.0,353.0
+2026-07-10,Dal Makhani,Friday,no,41.8,5.3,36.5
+2026-07-10,Veg Biryani,Friday,no,69.4,10.1,59.3
+2026-07-11,Chapati,Saturday,yes,463.0,61.0,402.0
+2026-07-11,Dal Makhani,Saturday,yes,54.4,4.7,49.7
+2026-07-11,Veg Biryani,Saturday,yes,93.7,12.4,81.3
+2026-07-12,Chapati,Sunday,yes,424.0,45.0,379.0
+2026-07-12,Dal Makhani,Sunday,yes,53.3,6.6,46.7
+2026-07-12,Veg Biryani,Sunday,yes,71.3,5.8,65.5
+2026-07-13,Chapati,Monday,no,283.0,14.0,269.0
+2026-07-13,Dal Makhani,Monday,no,34.6,3.5,31.1
+2026-07-13,Veg Biryani,Monday,no,41.5,3.1,38.4
+2026-07-14,Chapati,Tuesday,no,315.0,19.0,296.0
+2026-07-14,Dal Makhani,Tuesday,no,42.2,6.1,36.1
+2026-07-14,Veg Biryani,Tuesday,no,47.8,3.7,44.1
+2026-07-15,Chapati,Wednesday,no,347.0,38.0,309.0
+2026-07-15,Dal Makhani,Wednesday,no,39.7,2.8,36.9
+2026-07-15,Veg Biryani,Wednesday,no,46.5,8.0,38.5
+2026-07-16,Chapati,Thursday,yes,336.0,38.0,298.0
+2026-07-16,Dal Makhani,Thursday,yes,37.4,3.3,34.1
+2026-07-16,Veg Biryani,Thursday,yes,41.6,6.3,35.3
+2026-07-17,Chapati,Friday,no,395.0,47.0,348.0
+2026-07-17,Dal Makhani,Friday,no,42.7,4.5,38.2
+2026-07-17,Veg Biryani,Friday,no,68.4,12.1,56.3
+2026-07-18,Chapati,Saturday,yes,414.0,43.0,371.0
+2026-07-18,Dal Makhani,Saturday,yes,55.7,7.7,48.0
+2026-07-18,Veg Biryani,Saturday,yes,87.3,14.2,73.1
+2026-07-19,Chapati,Sunday,yes,389.0,49.0,340.0
+2026-07-19,Dal Makhani,Sunday,yes,52.7,5.1,47.6
+2026-07-19,Veg Biryani,Sunday,yes,81.9,8.8,73.1
+2026-07-20,Chapati,Monday,no,336.0,39.0,297.0
+2026-07-20,Dal Makhani,Monday,no,35.6,3.1,32.5
+2026-07-20,Veg Biryani,Monday,no,49.9,7.5,42.4
+2026-07-21,Chapati,Tuesday,no,333.0,38.0,295.0
+2026-07-21,Dal Makhani,Tuesday,no,39.4,6.1,33.3
+2026-07-21,Veg Biryani,Tuesday,no,50.2,8.2,42.0
+2026-07-22,Chapati,Wednesday,no,360.0,20.0,340.0
+2026-07-22,Dal Makhani,Wednesday,no,40.2,4.6,35.6
+2026-07-22,Veg Biryani,Wednesday,no,56.0,5.2,50.8
+2026-07-23,Chapati,Thursday,no,348.0,40.0,308.0
+2026-07-23,Dal Makhani,Thursday,no,41.1,4.4,36.7
+2026-07-23,Veg Biryani,Thursday,no,54.3,5.5,48.8
+2026-07-24,Chapati,Friday,no,368.0,31.0,337.0
+2026-07-24,Dal Makhani,Friday,no,50.2,8.1,42.1
+2026-07-24,Veg Biryani,Friday,no,70.0,8.0,62.0
+2026-07-25,Chapati,Saturday,yes,413.0,42.0,371.0
+2026-07-25,Dal Makhani,Saturday,yes,51.7,4.0,47.7
+2026-07-25,Veg Biryani,Saturday,yes,72.3,5.8,66.5
+2026-07-26,Chapati,Sunday,yes,410.0,62.0,348.0
+2026-07-26,Dal Makhani,Sunday,yes,49.8,4.3,45.5
+2026-07-26,Veg Biryani,Sunday,yes,87.1,14.2,72.9
+2026-07-27,Chapati,Monday,no,314.0,36.0,278.0
+2026-07-27,Dal Makhani,Monday,no,38.0,6.0,32.0
+2026-07-27,Veg Biryani,Monday,no,45.8,7.9,37.9
+2026-07-28,Chapati,Tuesday,no,251.0,15.0,236.0
+2026-07-28,Dal Makhani,Tuesday,no,36.6,4.1,32.5
+2026-07-28,Veg Biryani,Tuesday,no,50.1,9.0,41.1
+2026-07-29,Chapati,Wednesday,no,290.0,18.0,272.0
+2026-07-29,Dal Makhani,Wednesday,no,35.4,2.8,32.6
+2026-07-29,Veg Biryani,Wednesday,no,48.9,6.9,42.0
+2026-07-30,Chapati,Thursday,no,336.0,28.0,308.0
+2026-07-30,Dal Makhani,Thursday,no,34.2,4.8,29.4
+2026-07-30,Veg Biryani,Thursday,no,49.8,5.8,44.0
+2026-07-31,Chapati,Friday,no,378.0,47.0,331.0
+2026-07-31,Dal Makhani,Friday,no,44.1,7.0,37.1
+2026-07-31,Veg Biryani,Friday,no,63.9,6.2,57.7
+2026-08-01,Chapati,Saturday,yes,430.0,64.0,366.0
+2026-08-01,Dal Makhani,Saturday,yes,47.6,4.6,43.0
+2026-08-01,Veg Biryani,Saturday,yes,80.3,13.0,67.3
+2026-08-02,Chapati,Sunday,yes,364.0,28.0,336.0
+2026-08-02,Dal Makhani,Sunday,yes,50.8,7.2,43.6
+2026-08-02,Veg Biryani,Sunday,yes,82.6,11.4,71.2
+2026-08-03,Chapati,Monday,no,295.0,30.0,265.0
+2026-08-03,Dal Makhani,Monday,no,37.8,6.0,31.8
+2026-08-03,Veg Biryani,Monday,no,44.0,5.2,38.8
+2026-08-04,Chapati,Tuesday,no,288.0,19.0,269.0
+2026-08-04,Dal Makhani,Tuesday,no,33.2,1.9,31.3
+2026-08-04,Veg Biryani,Tuesday,no,49.4,7.1,42.3
+2026-08-05,Chapati,Wednesday,no,348.0,40.0,308.0
+2026-08-05,Dal Makhani,Wednesday,no,35.6,2.3,33.3
+2026-08-05,Veg Biryani,Wednesday,no,51.5,3.5,48.0
+2026-08-06,Chapati,Thursday,no,337.0,19.0,318.0
+2026-08-06,Dal Makhani,Thursday,no,41.7,3.1,38.6
+2026-08-06,Veg Biryani,Thursday,no,56.0,6.8,49.2
+2026-08-07,Chapati,Friday,no,421.0,64.0,357.0
+2026-08-07,Dal Makhani,Friday,no,51.0,8.1,42.9
+2026-08-07,Veg Biryani,Friday,no,70.2,9.4,60.8
+2026-08-08,Chapati,Saturday,yes,399.0,20.0,379.0
+2026-08-08,Dal Makhani,Saturday,yes,53.1,5.9,47.2
+2026-08-08,Veg Biryani,Saturday,yes,75.8,4.9,70.9
+2026-08-09,Chapati,Sunday,yes,419.0,38.0,381.0
+2026-08-09,Dal Makhani,Sunday,yes,50.7,5.7,45.0
+2026-08-09,Veg Biryani,Sunday,yes,80.1,9.1,71.0
+2026-08-10,Chapati,Monday,no,299.0,30.0,269.0
+2026-08-10,Dal Makhani,Monday,no,35.6,2.8,32.8
+2026-08-10,Veg Biryani,Monday,no,46.0,4.7,41.3
+2026-08-11,Chapati,Tuesday,no,330.0,48.0,282.0
+2026-08-11,Dal Makhani,Tuesday,no,37.5,2.3,35.2
+2026-08-11,Veg Biryani,Tuesday,no,46.4,2.4,44.0
+2026-08-12,Chapati,Wednesday,no,356.0,21.0,335.0
+2026-08-12,Dal Makhani,Wednesday,no,38.6,5.5,33.1
+2026-08-12,Veg Biryani,Wednesday,no,53.1,5.8,47.3
+2026-08-13,Chapati,Thursday,no,337.0,39.0,298.0
+2026-08-13,Dal Makhani,Thursday,no,41.5,5.5,36.0
+2026-08-13,Veg Biryani,Thursday,no,53.9,9.4,44.5
+2026-08-14,Chapati,Friday,no,350.0,26.0,324.0
+2026-08-14,Dal Makhani,Friday,no,46.2,4.6,41.6
+2026-08-14,Veg Biryani,Friday,no,68.2,10.4,57.8
+2026-08-15,Chapati,Saturday,yes,425.0,42.0,383.0
+2026-08-15,Dal Makhani,Saturday,yes,58.0,7.1,50.9
+2026-08-15,Veg Biryani,Saturday,yes,86.3,11.7,74.6
+2026-08-16,Chapati,Sunday,yes,473.0,43.0,430.0
+2026-08-16,Dal Makhani,Sunday,yes,61.8,9.7,52.1
+2026-08-16,Veg Biryani,Sunday,yes,94.0,5.1,88.9
+2026-08-17,Chapati,Monday,no,330.0,23.0,307.0
+2026-08-17,Dal Makhani,Monday,no,41.9,4.1,37.8
+2026-08-17,Veg Biryani,Monday,no,48.5,3.4,45.1
+2026-08-18,Chapati,Tuesday,no,356.0,18.0,338.0
+2026-08-18,Dal Makhani,Tuesday,no,37.6,2.7,34.9
+2026-08-18,Veg Biryani,Tuesday,no,54.2,2.7,51.5
+2026-08-19,Chapati,Wednesday,no,372.0,47.0,325.0
+2026-08-19,Dal Makhani,Wednesday,no,41.9,5.5,36.4
+2026-08-19,Veg Biryani,Wednesday,no,49.8,4.7,45.1
+2026-08-20,Chapati,Thursday,no,306.0,27.0,279.0
+2026-08-20,Dal Makhani,Thursday,no,32.7,3.1,29.6
+2026-08-20,Veg Biryani,Thursday,no,59.5,6.9,52.6
+2026-08-21,Chapati,Friday,no,319.0,25.0,294.0
+2026-08-21,Dal Makhani,Friday,no,49.1,7.5,41.6
+2026-08-21,Veg Biryani,Friday,no,61.2,5.3,55.9
+2026-08-22,Chapati,Saturday,yes,442.0,53.0,389.0
+2026-08-22,Dal Makhani,Saturday,yes,48.9,3.5,45.4
+2026-08-22,Veg Biryani,Saturday,yes,81.5,8.9,72.6
+2026-08-23,Chapati,Sunday,yes,411.0,35.0,376.0
+2026-08-23,Dal Makhani,Sunday,yes,52.3,4.7,47.6
+2026-08-23,Veg Biryani,Sunday,yes,91.6,16.2,75.4
+2026-08-24,Chapati,Monday,no,308.0,34.0,274.0
+2026-08-24,Dal Makhani,Monday,no,36.1,2.9,33.2
+2026-08-24,Veg Biryani,Monday,no,50.1,8.2,41.9
+2026-08-25,Chapati,Tuesday,no,343.0,50.0,293.0
+2026-08-25,Dal Makhani,Tuesday,no,41.1,6.7,34.4
+2026-08-25,Veg Biryani,Tuesday,no,48.9,8.0,40.9
+2026-08-26,Chapati,Wednesday,yes,294.0,30.0,264.0
+2026-08-26,Dal Makhani,Wednesday,yes,36.1,4.6,31.5
+2026-08-26,Veg Biryani,Wednesday,yes,56.4,10.0,46.4
+2026-08-27,Chapati,Thursday,no,333.0,31.0,302.0
+2026-08-27,Dal Makhani,Thursday,no,47.5,4.9,42.6
+2026-08-27,Veg Biryani,Thursday,no,48.2,2.5,45.7
+2026-08-28,Chapati,Friday,yes,359.0,26.0,333.0
+2026-08-28,Dal Makhani,Friday,yes,35.7,3.7,32.0
+2026-08-28,Veg Biryani,Friday,yes,61.7,8.8,52.9
+2026-08-29,Chapati,Saturday,yes,395.0,47.0,348.0
+2026-08-29,Dal Makhani,Saturday,yes,51.4,5.6,45.8
+2026-08-29,Veg Biryani,Saturday,yes,79.9,6.9,73.0
+2026-08-30,Chapati,Sunday,yes,405.0,48.0,357.0
+2026-08-30,Dal Makhani,Sunday,yes,50.2,4.8,45.4
+2026-08-30,Veg Biryani,Sunday,yes,81.9,12.0,69.9
+2026-08-31,Chapati,Monday,no,312.0,26.0,286.0
+2026-08-31,Dal Makhani,Monday,no,38.0,4.9,33.1
+2026-08-31,Veg Biryani,Monday,no,46.6,7.6,39.0
+2026-09-01,Chapati,Tuesday,no,308.0,37.0,271.0
+2026-09-01,Dal Makhani,Tuesday,no,36.2,5.7,30.5
+2026-09-01,Veg Biryani,Tuesday,no,51.2,8.6,42.6
+2026-09-02,Chapati,Wednesday,no,313.0,21.0,292.0
+2026-09-02,Dal Makhani,Wednesday,no,39.4,6.5,32.9
+2026-09-02,Veg Biryani,Wednesday,no,45.8,5.4,40.4
+2026-09-03,Chapati,Thursday,no,342.0,27.0,315.0
+2026-09-03,Dal Makhani,Thursday,no,41.3,5.9,35.4
+2026-09-03,Veg Biryani,Thursday,no,62.9,9.5,53.4
+2026-09-04,Chapati,Friday,yes,391.0,34.0,357.0
+2026-09-04,Dal Makhani,Friday,yes,50.7,4.3,46.4
+2026-09-04,Veg Biryani,Friday,yes,66.8,11.6,55.2
+2026-09-05,Chapati,Saturday,yes,419.0,30.0,389.0
+2026-09-05,Dal Makhani,Saturday,yes,51.0,4.5,46.5
+2026-09-05,Veg Biryani,Saturday,yes,75.9,11.1,64.8
+2026-09-06,Chapati,Sunday,yes,424.0,52.0,372.0
+2026-09-06,Dal Makhani,Sunday,yes,54.2,4.5,49.7
+2026-09-06,Veg Biryani,Sunday,yes,75.2,5.4,69.8
+2026-09-07,Chapati,Monday,no,356.0,51.0,305.0
+2026-09-07,Dal Makhani,Monday,no,39.7,3.1,36.6
+2026-09-07,Veg Biryani,Monday,no,52.4,3.9,48.5
+2026-09-08,Chapati,Tuesday,no,345.0,44.0,301.0
+2026-09-08,Dal Makhani,Tuesday,no,42.1,6.2,35.9
+2026-09-08,Veg Biryani,Tuesday,no,48.7,8.4,40.3
+2026-09-09,Chapati,Wednesday,no,334.0,19.0,315.0
+2026-09-09,Dal Makhani,Wednesday,no,45.2,6.5,38.7
+2026-09-09,Veg Biryani,Wednesday,no,51.0,3.3,47.7
+2026-09-10,Chapati,Thursday,no,351.0,29.0,322.0
+2026-09-10,Dal Makhani,Thursday,no,43.2,7.2,36.0
+2026-09-10,Veg Biryani,Thursday,no,49.4,2.6,46.8
+2026-09-11,Chapati,Friday,no,474.0,27.0,447.0
+2026-09-11,Dal Makhani,Friday,no,48.2,5.1,43.1
+2026-09-11,Veg Biryani,Friday,no,69.8,7.2,62.6
+2026-09-12,Chapati,Saturday,yes,471.0,60.0,411.0
+2026-09-12,Dal Makhani,Saturday,yes,67.5,11.1,56.4
+2026-09-12,Veg Biryani,Saturday,yes,84.7,8.1,76.6
+2026-09-13,Chapati,Sunday,yes,421.0,29.0,392.0
+2026-09-13,Dal Makhani,Sunday,yes,56.4,8.2,48.2
+2026-09-13,Veg Biryani,Sunday,yes,66.1,5.1,61.0
+2026-09-14,Chapati,Monday,yes,385.0,34.0,351.0
+2026-09-14,Dal Makhani,Monday,yes,48.7,6.5,42.2
+2026-09-14,Veg Biryani,Monday,yes,79.6,13.7,65.9
+2026-09-15,Chapati,Tuesday,no,359.0,31.0,328.0
+2026-09-15,Dal Makhani,Tuesday,no,37.0,2.9,34.1
+2026-09-15,Veg Biryani,Tuesday,no,52.3,4.9,47.4
+2026-09-16,Chapati,Wednesday,no,373.0,54.0,319.0
+2026-09-16,Dal Makhani,Wednesday,no,40.9,4.7,36.2
+2026-09-16,Veg Biryani,Wednesday,no,59.2,9.6,49.6
+2026-09-17,Chapati,Thursday,no,464.0,70.0,394.0
+2026-09-17,Dal Makhani,Thursday,no,46.8,7.8,39.0
+2026-09-17,Veg Biryani,Thursday,no,60.6,9.3,51.3
+2026-09-18,Chapati,Friday,no,380.0,44.0,336.0
+2026-09-18,Dal Makhani,Friday,no,49.4,6.9,42.5
+2026-09-18,Veg Biryani,Friday,no,72.1,12.4,59.7
+2026-09-19,Chapati,Saturday,yes,398.0,28.0,370.0
+2026-09-19,Dal Makhani,Saturday,yes,56.7,6.3,50.4
+2026-09-19,Veg Biryani,Saturday,yes,94.4,14.5,79.9
+2026-09-20,Chapati,Sunday,yes,474.0,72.0,402.0
+2026-09-20,Dal Makhani,Sunday,yes,55.4,7.4,48.0
+2026-09-20,Veg Biryani,Sunday,yes,69.8,3.7,66.1
+2026-09-21,Chapati,Monday,no,332.0,51.0,281.0
+2026-09-21,Dal Makhani,Monday,no,37.6,5.6,32.0
+2026-09-21,Veg Biryani,Monday,no,48.9,6.5,42.4
+2026-09-22,Chapati,Tuesday,no,332.0,47.0,285.0
+2026-09-22,Dal Makhani,Tuesday,no,37.0,3.5,33.5
+2026-09-22,Veg Biryani,Tuesday,no,47.5,4.2,43.3
+2026-09-23,Chapati,Wednesday,no,304.0,32.0,272.0
+2026-09-23,Dal Makhani,Wednesday,no,44.5,5.1,39.4
+2026-09-23,Veg Biryani,Wednesday,no,56.1,6.3,49.8
+2026-09-24,Chapati,Thursday,no,391.0,40.0,351.0
+2026-09-24,Dal Makhani,Thursday,no,46.1,7.1,39.0
+2026-09-24,Veg Biryani,Thursday,no,60.5,6.6,53.9
+2026-09-25,Chapati,Friday,no,372.0,22.0,350.0
+2026-09-25,Dal Makhani,Friday,no,52.4,6.2,46.2
+2026-09-25,Veg Biryani,Friday,no,75.8,12.7,63.1
+2026-09-26,Chapati,Saturday,yes,473.0,31.0,442.0
+2026-09-26,Dal Makhani,Saturday,yes,52.8,3.0,49.8
+2026-09-26,Veg Biryani,Saturday,yes,93.4,11.1,82.3
+2026-09-27,Chapati,Sunday,yes,431.0,22.0,409.0
+2026-09-27,Dal Makhani,Sunday,yes,51.1,3.1,48.0
+2026-09-27,Veg Biryani,Sunday,yes,83.3,9.9,73.4
+2026-09-28,Chapati,Monday,no,328.0,39.0,289.0
+2026-09-28,Dal Makhani,Monday,no,37.3,2.9,34.4
+2026-09-28,Veg Biryani,Monday,no,51.2,6.5,44.7
+2026-09-29,Chapati,Tuesday,no,327.0,20.0,307.0
+2026-09-29,Dal Makhani,Tuesday,no,41.1,6.1,35.0
+2026-09-29,Veg Biryani,Tuesday,no,51.5,4.4,47.1
+2026-09-30,Chapati,Wednesday,no,373.0,49.0,324.0
+2026-09-30,Dal Makhani,Wednesday,no,39.5,2.7,36.8
+2026-09-30,Veg Biryani,Wednesday,no,66.2,11.7,54.5
+2026-10-01,Chapati,Thursday,no,382.0,46.0,336.0
+2026-10-01,Dal Makhani,Thursday,no,41.8,3.7,38.1
+2026-10-01,Veg Biryani,Thursday,no,57.1,7.0,50.1
+2026-10-02,Chapati,Friday,yes,457.0,22.0,435.0
+2026-10-02,Dal Makhani,Friday,yes,59.1,8.4,50.7
+2026-10-02,Veg Biryani,Friday,yes,79.5,10.3,69.2
+2026-10-03,Chapati,Saturday,yes,459.0,27.0,432.0
+2026-10-03,Dal Makhani,Saturday,yes,66.0,5.5,60.5
+2026-10-03,Veg Biryani,Saturday,yes,91.3,5.9,85.4
+2026-10-04,Chapati,Sunday,yes,512.0,68.0,444.0
+2026-10-04,Dal Makhani,Sunday,yes,55.6,4.0,51.6
+2026-10-04,Veg Biryani,Sunday,yes,87.3,4.9,82.4
+2026-10-05,Chapati,Monday,no,380.0,49.0,331.0
+2026-10-05,Dal Makhani,Monday,no,39.2,3.1,36.1
+2026-10-05,Veg Biryani,Monday,no,45.7,2.6,43.1
+2026-10-06,Chapati,Tuesday,no,261.0,21.0,240.0
+2026-10-06,Dal Makhani,Tuesday,no,44.4,7.4,37.0
+2026-10-06,Veg Biryani,Tuesday,no,54.1,7.6,46.5
+2026-10-07,Chapati,Wednesday,no,377.0,51.0,326.0
+2026-10-07,Dal Makhani,Wednesday,no,43.8,4.8,39.0
+2026-10-07,Veg Biryani,Wednesday,no,59.0,9.9,49.1
+2026-10-08,Chapati,Thursday,no,364.0,24.0,340.0
+2026-10-08,Dal Makhani,Thursday,no,47.9,7.9,40.0
+2026-10-08,Veg Biryani,Thursday,no,63.7,8.3,55.4
+2026-10-09,Chapati,Friday,no,406.0,29.0,377.0
+2026-10-09,Dal Makhani,Friday,no,43.7,3.6,40.1
+2026-10-09,Veg Biryani,Friday,no,71.5,5.1,66.4
+2026-10-10,Chapati,Saturday,yes,431.0,42.0,389.0
+2026-10-10,Dal Makhani,Saturday,yes,56.6,7.9,48.7
+2026-10-10,Veg Biryani,Saturday,yes,96.3,10.9,85.4
+2026-10-11,Chapati,Sunday,yes,476.0,29.0,447.0
+2026-10-11,Dal Makhani,Sunday,yes,56.3,8.4,47.9
+2026-10-11,Veg Biryani,Sunday,yes,98.2,16.8,81.4
+2026-10-12,Chapati,Monday,no,352.0,53.0,299.0
+2026-10-12,Dal Makhani,Monday,no,33.9,2.1,31.8
+2026-10-12,Veg Biryani,Monday,no,58.2,10.0,48.2
+2026-10-13,Chapati,Tuesday,no,346.0,30.0,316.0
+2026-10-13,Dal Makhani,Tuesday,no,37.2,3.3,33.9
+2026-10-13,Veg Biryani,Tuesday,no,50.3,5.0,45.3
+2026-10-14,Chapati,Wednesday,no,376.0,55.0,321.0
+2026-10-14,Dal Makhani,Wednesday,no,41.3,6.2,35.1
+2026-10-14,Veg Biryani,Wednesday,no,50.2,3.8,46.4
+2026-10-15,Chapati,Thursday,no,360.0,40.0,320.0
+2026-10-15,Dal Makhani,Thursday,no,41.2,3.7,37.5
+2026-10-15,Veg Biryani,Thursday,no,62.6,9.1,53.5
+2026-10-16,Chapati,Friday,yes,565.0,80.0,485.0
+2026-10-16,Dal Makhani,Friday,yes,65.4,8.0,57.4
+2026-10-16,Veg Biryani,Friday,yes,88.1,12.2,75.9
+2026-10-17,Chapati,Saturday,yes,559.0,61.0,498.0
+2026-10-17,Dal Makhani,Saturday,yes,52.7,3.0,49.7
+2026-10-17,Veg Biryani,Saturday,yes,92.0,5.7,86.3
+2026-10-18,Chapati,Sunday,yes,421.0,22.0,399.0
+2026-10-18,Dal Makhani,Sunday,yes,53.7,7.0,46.7
+2026-10-18,Veg Biryani,Sunday,yes,87.3,14.5,72.8
+2026-10-19,Chapati,Monday,yes,467.0,39.0,428.0
+2026-10-19,Dal Makhani,Monday,yes,62.1,6.9,55.2
+2026-10-19,Veg Biryani,Monday,yes,78.2,7.9,70.3
+2026-10-20,Chapati,Tuesday,yes,494.0,29.0,465.0
+2026-10-20,Dal Makhani,Tuesday,yes,60.8,3.9,56.9
+2026-10-20,Veg Biryani,Tuesday,yes,77.8,4.4,73.4
+2026-10-21,Chapati,Wednesday,yes,422.0,43.0,379.0
+2026-10-21,Dal Makhani,Wednesday,yes,56.1,4.5,51.6
+2026-10-21,Veg Biryani,Wednesday,yes,66.6,6.9,59.7
+2026-10-22,Chapati,Thursday,no,324.0,23.0,301.0
+2026-10-22,Dal Makhani,Thursday,no,38.3,2.6,35.7
+2026-10-22,Veg Biryani,Thursday,no,53.5,7.2,46.3
+2026-10-23,Chapati,Friday,no,379.0,25.0,354.0
+2026-10-23,Dal Makhani,Friday,no,43.5,3.4,40.1
+2026-10-23,Veg Biryani,Friday,no,68.9,8.5,60.4
+2026-10-24,Chapati,Saturday,yes,486.0,58.0,428.0
+2026-10-24,Dal Makhani,Saturday,yes,56.9,5.4,51.5
+2026-10-24,Veg Biryani,Saturday,yes,90.0,11.7,78.3
+2026-10-25,Chapati,Sunday,yes,489.0,67.0,422.0
+2026-10-25,Dal Makhani,Sunday,yes,54.5,5.4,49.1
+2026-10-25,Veg Biryani,Sunday,yes,98.3,16.7,81.6
+2026-10-26,Chapati,Monday,no,350.0,30.0,320.0
+2026-10-26,Dal Makhani,Monday,no,39.0,3.2,35.8
+2026-10-26,Veg Biryani,Monday,no,51.7,5.7,46.0
+2026-10-27,Chapati,Tuesday,no,323.0,17.0,306.0
+2026-10-27,Dal Makhani,Tuesday,no,37.2,2.6,34.6
+2026-10-27,Veg Biryani,Tuesday,no,62.9,7.1,55.8
+2026-10-28,Chapati,Wednesday,no,353.0,25.0,328.0
+2026-10-28,Dal Makhani,Wednesday,no,40.5,5.2,35.3
+2026-10-28,Veg Biryani,Wednesday,no,57.8,3.9,53.9
+2026-10-29,Chapati,Thursday,no,398.0,38.0,360.0
+2026-10-29,Dal Makhani,Thursday,no,46.0,6.5,39.5
+2026-10-29,Veg Biryani,Thursday,no,66.4,9.8,56.6
+2026-10-30,Chapati,Friday,no,379.0,34.0,345.0
+2026-10-30,Dal Makhani,Friday,no,55.5,9.2,46.3
+2026-10-30,Veg Biryani,Friday,no,67.5,9.0,58.5
+2026-10-31,Chapati,Saturday,yes,448.0,46.0,402.0
+2026-10-31,Dal Makhani,Saturday,yes,57.4,5.5,51.9
+2026-10-31,Veg Biryani,Saturday,yes,99.2,16.4,82.8
+2026-11-01,Chapati,Sunday,yes,489.0,64.0,425.0
+2026-11-01,Dal Makhani,Sunday,yes,58.5,8.6,49.9
+2026-11-01,Veg Biryani,Sunday,yes,86.2,6.9,79.3
+2026-11-02,Chapati,Monday,no,303.0,16.0,287.0
+2026-11-02,Dal Makhani,Monday,no,46.9,5.4,41.5
+2026-11-02,Veg Biryani,Monday,no,56.6,6.1,50.5
+2026-11-03,Chapati,Tuesday,no,331.0,26.0,305.0
+2026-11-03,Dal Makhani,Tuesday,no,41.8,5.2,36.6
+2026-11-03,Veg Biryani,Tuesday,no,53.1,7.7,45.4
+2026-11-04,Chapati,Wednesday,no,352.0,18.0,334.0
+2026-11-04,Dal Makhani,Wednesday,no,41.2,3.3,37.9
+2026-11-04,Veg Biryani,Wednesday,no,57.6,9.6,48.0
+2026-11-05,Chapati,Thursday,no,447.0,66.0,381.0
+2026-11-05,Dal Makhani,Thursday,no,50.7,6.3,44.4
+2026-11-05,Veg Biryani,Thursday,no,61.6,5.6,56.0
+2026-11-06,Chapati,Friday,no,431.0,50.0,381.0
+2026-11-06,Dal Makhani,Friday,no,56.8,6.1,50.7
+2026-11-06,Veg Biryani,Friday,no,82.0,10.9,71.1
+2026-11-07,Chapati,Saturday,yes,546.0,70.0,476.0
+2026-11-07,Dal Makhani,Saturday,yes,69.6,11.1,58.5
+2026-11-07,Veg Biryani,Saturday,yes,98.0,5.3,92.7
+2026-11-08,Chapati,Sunday,yes,515.0,43.0,472.0
+2026-11-08,Dal Makhani,Sunday,yes,63.0,6.9,56.1
+2026-11-08,Veg Biryani,Sunday,yes,84.6,4.1,80.5
+2026-11-09,Chapati,Monday,no,390.0,49.0,341.0
+2026-11-09,Dal Makhani,Monday,no,48.2,6.4,41.8
+2026-11-09,Veg Biryani,Monday,no,61.9,9.4,52.5
+2026-11-10,Chapati,Tuesday,no,405.0,56.0,349.0
+2026-11-10,Dal Makhani,Tuesday,no,45.2,4.4,40.8
+2026-11-10,Veg Biryani,Tuesday,no,64.0,7.1,56.9
+2026-11-11,Chapati,Wednesday,yes,471.0,49.0,422.0
+2026-11-11,Dal Makhani,Wednesday,yes,54.3,4.2,50.1
+2026-11-11,Veg Biryani,Wednesday,yes,70.3,7.7,62.6
+2026-11-12,Chapati,Thursday,no,385.0,31.0,354.0
+2026-11-12,Dal Makhani,Thursday,no,50.0,4.1,45.9
+2026-11-12,Veg Biryani,Thursday,no,76.1,13.7,62.4
+2026-11-13,Chapati,Friday,no,438.0,39.0,399.0
+2026-11-13,Dal Makhani,Friday,no,51.1,4.5,46.6
+2026-11-13,Veg Biryani,Friday,no,70.9,5.3,65.6
+2026-11-14,Chapati,Saturday,yes,492.0,70.0,422.0
+2026-11-14,Dal Makhani,Saturday,yes,61.2,7.7,53.5
+2026-11-14,Veg Biryani,Saturday,yes,93.6,6.9,86.7
+2026-11-15,Chapati,Sunday,yes,429.0,37.0,392.0
+2026-11-15,Dal Makhani,Sunday,yes,63.4,10.2,53.2
+2026-11-15,Veg Biryani,Sunday,yes,94.8,16.2,78.6
+2026-11-16,Chapati,Monday,no,341.0,21.0,320.0
+2026-11-16,Dal Makhani,Monday,no,42.6,5.3,37.3
+2026-11-16,Veg Biryani,Monday,no,55.1,5.8,49.3
+2026-11-17,Chapati,Tuesday,no,374.0,50.0,324.0
+2026-11-17,Dal Makhani,Tuesday,no,43.6,5.9,37.7
+2026-11-17,Veg Biryani,Tuesday,no,62.6,11.2,51.4
+2026-11-18,Chapati,Wednesday,no,402.0,37.0,365.0
+2026-11-18,Dal Makhani,Wednesday,no,39.2,5.5,33.7
+2026-11-18,Veg Biryani,Wednesday,no,57.9,7.4,50.5
+2026-11-19,Chapati,Thursday,no,369.0,20.0,349.0
+2026-11-19,Dal Makhani,Thursday,no,42.0,4.7,37.3
+2026-11-19,Veg Biryani,Thursday,no,56.7,5.8,50.9
+2026-11-20,Chapati,Friday,no,458.0,41.0,417.0
+2026-11-20,Dal Makhani,Friday,no,53.5,5.1,48.4
+2026-11-20,Veg Biryani,Friday,no,81.4,8.9,72.5
+2026-11-21,Chapati,Saturday,yes,510.0,62.0,448.0
+2026-11-21,Dal Makhani,Saturday,yes,65.6,8.0,57.6
+2026-11-21,Veg Biryani,Saturday,yes,99.6,10.1,89.5
+2026-11-22,Chapati,Sunday,yes,491.0,43.0,448.0
+2026-11-22,Dal Makhani,Sunday,yes,68.0,9.8,58.2
+2026-11-22,Veg Biryani,Sunday,yes,99.8,7.3,92.5
+2026-11-23,Chapati,Monday,no,397.0,34.0,363.0
+2026-11-23,Dal Makhani,Monday,no,43.5,7.1,36.4
+2026-11-23,Veg Biryani,Monday,no,59.3,5.3,54.0
+2026-11-24,Chapati,Tuesday,yes,384.0,46.0,338.0
+2026-11-24,Dal Makhani,Tuesday,yes,41.6,3.3,38.3
+2026-11-24,Veg Biryani,Tuesday,yes,68.3,11.2,57.1
+2026-11-25,Chapati,Wednesday,no,407.0,58.0,349.0
+2026-11-25,Dal Makhani,Wednesday,no,42.6,4.3,38.3
+2026-11-25,Veg Biryani,Wednesday,no,54.1,2.8,51.3
+2026-11-26,Chapati,Thursday,no,357.0,24.0,333.0
+2026-11-26,Dal Makhani,Thursday,no,39.7,4.5,35.2
+2026-11-26,Veg Biryani,Thursday,no,57.3,4.7,52.6
+2026-11-27,Chapati,Friday,no,387.0,19.0,368.0
+2026-11-27,Dal Makhani,Friday,no,59.7,7.6,52.1
+2026-11-27,Veg Biryani,Friday,no,74.2,11.6,62.6
+2026-11-28,Chapati,Saturday,yes,539.0,80.0,459.0
+2026-11-28,Dal Makhani,Saturday,yes,67.0,7.1,59.9
+2026-11-28,Veg Biryani,Saturday,yes,114.6,20.5,94.1
+2026-11-29,Chapati,Sunday,yes,536.0,78.0,458.0
+2026-11-29,Dal Makhani,Sunday,yes,61.6,9.3,52.3
+2026-11-29,Veg Biryani,Sunday,yes,90.7,5.0,85.7
+2026-11-30,Chapati,Monday,no,376.0,46.0,330.0
+2026-11-30,Dal Makhani,Monday,no,45.0,6.9,38.1
+2026-11-30,Veg Biryani,Monday,no,59.0,8.3,50.7
+2026-12-01,Chapati,Tuesday,no,354.0,35.0,319.0
+2026-12-01,Dal Makhani,Tuesday,no,42.2,4.7,37.5
+2026-12-01,Veg Biryani,Tuesday,no,56.4,6.1,50.3
+2026-12-02,Chapati,Wednesday,no,387.0,48.0,339.0
+2026-12-02,Dal Makhani,Wednesday,no,48.3,6.4,41.9
+2026-12-02,Veg Biryani,Wednesday,no,65.5,7.5,58.0
+
