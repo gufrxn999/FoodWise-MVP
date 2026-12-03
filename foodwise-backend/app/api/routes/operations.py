@@ -1,5 +1,7 @@
 from datetime import datetime, timedelta
 from statistics import mean
+from datetime import date
+from fastapi import Request
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select
@@ -160,9 +162,19 @@ def waste_trend(db: Session = Depends(get_db)):
     return [{"date": str(day), "quantity": round(float(qty), 2)} for day, qty in rows]
 
 @router.get("/predictions/waste")
-def prediction(food_item_id: int | None = None, db: Session = Depends(get_db)):
-    query = select(WasteRecord.quantity)
-    if food_item_id: query = query.where(WasteRecord.food_item_id == food_item_id)
-    values = [float(v) for v in db.scalars(query).all()]
-    baseline = mean(values[-7:]) if values else 0
-    return {"food_item_id": food_item_id, "predicted_waste_kg": round(baseline, 2), "recommended_production_kg": round(max(baseline * 3, 0), 2), "method": "rolling-average baseline", "training_rows": len(values)}
+def prediction(request: Request, food_item_id: int | None = None, db: Session = Depends(get_db)):
+    item = db.get(FoodItem, food_item_id) if food_item_id else db.scalar(select(FoodItem).order_by(FoodItem.id))
+    if not item:
+        return {"food_item_id": food_item_id, "predicted_demand_kg": 0, "recommended_production_kg": 0, "predicted_waste_kg": 0, "method": "waiting for food item", "model_status": "no data", "training_rows": 0}
+    records = db.scalars(select(ProductionRecord).where(ProductionRecord.food_item_id == item.id).order_by(ProductionRecord.produced_at.desc()).limit(7)).all()
+    history = [float(row.quantity) for row in reversed(records)]
+    predictor = getattr(request.app.state, "predictor", None)
+    if predictor and len(history) == 7:
+        try:
+            forecast = predictor.predict_next_day(item.name, date.today().strftime("%A"), False, history)
+            return {"food_item_id": item.id, "item": item.name, "predicted_demand_kg": forecast["demand"], "recommended_production_kg": forecast["cook"], "predicted_waste_kg": forecast["expected_waste"], "method": f"trained {predictor.model_name} model", "model_status": "ready", "training_rows": len(records)}
+        except (ValueError, KeyError):
+            pass
+    baseline = mean(history) if history else 0
+    return {"food_item_id": item.id, "item": item.name, "predicted_demand_kg": round(baseline, 2), "recommended_production_kg": round(baseline, 2), "predicted_waste_kg": 0, "method": "recent production baseline", "model_status": "need 7 records or compatible item name", "training_rows": len(records)}
+
